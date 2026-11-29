@@ -1,102 +1,94 @@
 {
- "erstellt": "2026-11-28T14:02:35.508259+00:00",
+ "erstellt": "2026-11-29T13:59:46.194495+00:00",
  "themen": [
   {
    "name": "Wirtschaft",
    "meldungen": [
     {
-     "titel": "SAP plant massiven Stellenabbau durch KI-Automatisierung",
-     "text": "Der Softwarekonzern SAP erwägt laut Medienberichten den Abbau von mehr als 10.000 Arbeitsplätzen. Hintergrund dieser Maßnahme ist die zunehmende Automatisierung von Prozessen durch Künstliche Intelligenz. Während in einigen Bereichen massiv Stellen wegfallen, sollen an anderer Stelle neue Positionen entstehen. Die Folge ist eine tiefgreifende Umstrukturierung des Walldorfer DAX-Unternehmens, um im Wettbewerb der KI-gestützten Softwareentwicklung bestehen zu können.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html"
-      },
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/sap-stellenabbau-ki-software-cyberangriff-li.3587054"
-      }
-     ]
-    },
-    {
-     "titel": "Pablo Hernández de Cos wird neuer EZB-Präsident",
-     "text": "Der Spanier Pablo Hernández de Cos wurde als künftiger Chef der Europäischen Zentralbank (EZB) festgelegt, eine Entscheidung, die maßgeblich von Emmanuel Macron beeinflusst wurde. De Cos gilt als Vertreter einer eher lockeren Geldpolitik, was in Zeiten hoher Inflation zu Konflikten führen könnte. Er tritt sein Amt in einer Phase wirtschaftlicher Instabilität an und muss sich unmittelbar der Frage nach weiteren Zinsschritten stellen. Die Folgen könnten eine Fortführung der expansiven Geldpolitik und potenzielle Spannungen innerhalb des EZB-Rats sein.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html"
-      },
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/ezb-pablo-hernandez-de-cos-christine-lagarde-markus-brunnermeier-inflation-li.3587049"
-      }
-     ]
-    },
-    {
-     "titel": "Deutscher Arbeitsmarkt im November ohne Herbstbelebung",
-     "text": "Die Zahl der Arbeitslosen in Deutschland ist im November nur geringfügig gesunken, womit die übliche saisonale Belebung weitgehend ausblieb. Besonders kritisch ist die Lage für Menschen mit Schwerbehinderung, deren Arbeitslosenquote mit zwölf Prozent fast doppelt so hoch liegt wie im Gesamtdurchschnitt. Firmen versuchen dem allgemeinen Fachkräftemangel verstärkt durch interne Weiterbildung zu begegnen, da Zuwanderung allein die demografischen Lücken nicht mehr füllt. Die schwache wirtschaftliche Dynamik verzögert somit eine spürbare Erholung auf dem Jobmarkt.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/demografie-fachkraefte-weiterbildung-100.html"
-      },
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/arbeitslosenzahlen-november-108.html"
-      },
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Bundesregierung plant Abgabe für KI-Inhalte",
-     "text": "Die Bundesregierung beabsichtigt, Anbieter von Künstlicher Intelligenz künftig finanziell zu belangen, wenn deren Modelle Inhalte erzeugen. Diese Regelung soll greifen, sobald die KI-generierten Werke in direkter Konkurrenz zu von Menschen geschaffenen Inhalten stehen. Ziel ist es, die Urheber menschlicher Werke zu schützen und einen fairen Wettbewerb zu gewährleisten. Dies könnte die Kosten für KI-Dienstleister in Deutschland erhöhen und neue rechtliche Rahmenbedingungen für die Branche schaffen.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/technologie/ki-urheberrecht-verguetung-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Widersprüchliche Berichte über Hackerangriff auf SAP",
-     "text": "Medienberichte über einen Hackerangriff auf den Softwaregiganten SAP sorgen für Unruhe, da Mitarbeiter angehalten wurden, ihre Zugangsdaten zu ändern. Der Konzern selbst wollte einen erfolgreichen Angriff bisher nicht bestätigen und spricht lediglich von verdächtigen Aktivitäten. Warum die Sicherheitsmaßnahmen verschärft wurden, bleibt ohne offizielle Bestätigung unklar. Sollten sich die Berichte bewahrheiten, könnten sensible Kundendaten gefährdet sein, was das Vertrauen in die Sicherheit der SAP-Systeme belasten würde.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-hacker-angriff-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Chinesische Investitionen in deutsche Firmen werden zum Risiko",
-     "text": "Ehemals als Retter gefeierte chinesische Investoren entwickeln sich für deutsche Weltmarktführer zunehmend zum wirtschaftlichen Risiko. Viele Unternehmen, bei denen chinesische Firmen eingestiegen sind, stecken heute in tiefen Krisen, da versprochene Synergien ausblieben. Die Bundesregierung ringt angesichts dieser Entwicklung um einen neuen Kurs im Umgang mit ausländischen Beteiligungen an kritischen Industrien. Die Folge ist eine restriktivere Prüfung von Übernahmen, um die technologische Souveränität Deutschlands zu schützen.",
+     "titel": "Uber übernimmt Delivery Hero für 13 Milliarden Euro",
+     "text": "Der US-Fahrdienstleister Uber übernimmt den Berliner Lieferdienst Delivery Hero für eine Summe von 13 Milliarden Euro. Warum? Delivery Hero, einst ein erfolgreiches Dax-Unternehmen, wird nun Teil der globalen Expansionsstrategie von Uber. Folgen: Uber festigt durch diese Milliardenakquisition seine Marktposition im internationalen Liefersektor massiv.",
      "quellen": [
       {
        "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/china-kuka-kiekert-putzmeister-investoren-deutschland-li.3583490"
+       "url": "https://www.sueddeutsche.de/wirtschaft/uber-delivery-hero-uebernahme-berlin-essenslieferdienste-li.3587297"
       }
      ]
     },
     {
-     "titel": "Turbulente Börsenwoche für KI-Konzern Anthropic",
-     "text": "Der KI-Spezialist Anthropic erlebte nach seinem Börsengang in New York eine spektakuläre erste Woche mit extremen Kursschwankungen. Trotz hoher Erwartungen fällt die Bilanz nach den ersten Handelstagen ernüchternd aus, da die Aktie deutlich an Boden verlor. Ursache ist die Skepsis der Anleger bezüglich der langfristigen Profitabilität von KI-Geschäftsmodellen. Diese Entwicklung könnte Auswirkungen auf die Bewertung anderer Tech-Startups haben, die ebenfalls einen Börsengang planen.",
+     "titel": "Sorge vor erneutem Anstieg der Inflationsrate",
+     "text": "Trotz einer aktuellen Beruhigung der Preise deuten die Erwartungen von Unternehmen und steigende Erzeugerpreise auf eine mögliche neue Teuerungswelle im kommenden Jahr hin. Warum? Firmen planen vermehrt Preiserhöhungen ein, was den bisherigen Abwärtstrend stoppen könnte. Folgen: Verbraucher müssen sich im neuen Jahr auf wieder stärker steigende Preise einstellen.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html"
+       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html"
       }
      ]
     },
     {
-     "titel": "Quantencomputer-Durchbruch in Garching",
-     "text": "Ein Start-up aus Garching hat erfolgreich einen Quantencomputer mit Software von SAP verbunden, was als wichtiger technologischer Meilenstein gilt. Dieser Erfolg demonstriert die praktische Anwendbarkeit von Quantencomputing in Verbindung mit etablierter Unternehmenssoftware in Deutschland. Warum dies gerade jetzt gelingt, liegt an der fortgeschrittenen Entwicklung lokaler Hardware-Lösungen. Die Folge könnte eine Beschleunigung komplexer Datenanalysen für Großunternehmen sein.",
+     "titel": "Einführung eines Spritpreisdeckels ab Januar",
+     "text": "Ab dem 4. Januar soll ein Spritpreisdeckel als Nachfolger des Tankrabatts eine Preisobergrenze an den Tankstellen festlegen. Warum? Die Bundesregierung beabsichtigt, die finanzielle Belastung der Autofahrer durch gedeckelte Preise zu begrenzen, wobei die Maßnahme zeitlich befristet ist und Ausnahmen vorsieht. Folgen: Es bleibt abzuwarten, ob die Obergrenze effektiv hilft, sie soll jedoch kurzfristig für stabilere Kosten an den Zapfsäulen sorgen.",
      "quellen": [
       {
        "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/quantencomputer-sap-planqc-garching-li.3586751"
+       "url": "https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-benzinpreis-tankrabatt-hoechstpreis-tankstelle-li.3587872"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/digitales/keyless-cars-sicherheitsluecke-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Politischer Streit um VW-Sparpläne verschärft sich",
+     "text": "Niedersachsens Ministerpräsident Lies hat den Vorstand von Volkswagen unter Oliver Blume für dessen Umgang mit den geplanten Sparmaßnahmen scharf kritisiert. Warum? Die Landesregierung empfindet die Kommunikation und die Art der Sparpläne als unangemessen gegenüber der Belegschaft. Folgen: Das Verhältnis zwischen der niedersächsischen Politik und der Konzernführung ist stark belastet, während man sich bei VW über die Schärfe der Vorwürfe wundert.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/tarifstreit-ig-metall-wolfsburg-niedersachsen-sparen-golf-li.3587789"
+      }
+     ]
+    },
+    {
+     "titel": "EU verschiebt strengere Emissionsregeln für Plug-in-Hybride",
+     "text": "Die Europäische Kommission hat die Anpassung des sogenannten Utility Factors zur Emissionsbewertung von Plug-in-Hybriden auf das Jahr 2030 verschoben. Warum? Die Entscheidung erfolgte kurz vor dem geplanten Inkrafttreten der strengeren Vorgaben zur CO2-Berechnung. Folgen: Fahrzeughersteller erhalten eine längere Übergangsfrist zur Anpassung ihrer Flotten, während die tatsächliche Umweltbilanz vorerst nach alten Standards bewertet wird.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/plug-in-hybride-eu-kommission-emissionsbewertung-utility-factor-autoindustrie-li.3587875"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/cartoon-meissners-strategen-li.3587848"
+      }
+     ]
+    },
+    {
+     "titel": "US-Demokraten nehmen Steuerschlupflöcher von Tech-Milliardären ins Visier",
+     "text": "In den USA planen die Demokraten, spezielle Treuhandfonds (GRATs) zu schließen, die von Milliardären wie Elon Musk, Jensen Huang und Satya Nadella zur Steuervermeidung genutzt werden. Warum? Diese Instrumente ermöglichen es Superreichen, Vermögenswerte nahezu steuerfrei an Erben zu übertragen. Folgen: Eine Schließung dieser Lücken könnte die Steuerlast für die reichsten Unternehmer der US-Tech-Branche massiv erhöhen.",
+     "quellen": [
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "titel": "RWE-Chef fordert Netzausbau und höhere Strompreise für KI",
+     "text": "Markus Krebber, Chef des Energiekonzerns RWE, fordert ein höheres Tempo beim Netzausbau und ein neues Preismodell, bei dem KI-Konzerne mehr für Strom zahlen sollen. Warum? Ein stabiles Energiesystem darf laut Krebber nicht „auf Kante genäht“ sein, um die Versorgungssicherheit zu gewährleisten. Folgen: Höhere Kosten für rechenintensive Industrien könnten den notwendigen Ausbau der Infrastruktur finanzieren.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/markus-krebber-rwe-auktion-netzpaket-gasspeicher-li.3582634"
+      }
+     ]
+    },
+    {
+     "titel": "Anforderungen an die Unabhängigkeit des neuen EZB-Chefs",
+     "text": "Der designierte EZB-Chef Pablo Hernández de Cos steht vor der Herausforderung, die Unabhängigkeit der Zentralbank gegenüber nationalen Finanzproblemen, insbesondere in Frankreich, zu wahren. Warum? Die Geldpolitik darf nicht zur Lösung staatlicher Haushaltsprobleme instrumentalisiert werden. Folgen: Die EZB muss ihre Glaubwürdigkeit durch eine strikte Trennung von Fiskal- und Geldpolitik schützen.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/ezb-hernandez-de-cos-frankreich-staatsanleihen-leitzins-kommentar-li.3587115"
       }
      ]
     }
@@ -107,24 +99,19 @@
    "name": "Logistik",
    "meldungen": [
     {
-     "titel": "US-Schienengüterverkehr verzeichnet deutliches Wachstum",
-     "text": "Das Frachtaufkommen auf US-Schienen ist in der aktuellen Woche um 4,7 % gegenüber dem Vorjahr gestiegen. Besonders hervorzuheben ist der Anstieg im intermodalen Verkehr, der ein Plus von 8,3 % verzeichnete. Ursache für diesen Zuwachs ist eine verstärkte Nachfrage nach kombinierten Transportlösungen. Für die Logistikbranche bedeutet dies eine Stabilisierung der Lieferketten und eine effizientere Auslastung der Schieneninfrastruktur in Nordamerika.",
+     "titel": "Forderung nach einheitlicher Handelsstrategie in Nordamerika",
+     "text": "Der ehemalige CEO von Toyota Mexiko, Luis Lozano, warnt vor den Auswirkungen steigender Zölle auf nordamerikanische Automobilhersteller. Warum? Chinesische Konkurrenten gewinnen zunehmend Marktanteile, während Zölle die Produktion in den USA, Mexiko und Kanada verteuern. Folgen: Lozano fordert eine koordinierte Industriestrategie der drei Länder, um im globalen Wettbewerb gegen China bestehen zu können.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3"
+       "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
       }
      ]
     },
     {
-     "titel": "Expeditors International veröffentlicht Umsatzanteile",
-     "text": "Der Logistikdienstleister Expeditors International hat im Rahmen eines seltenen Investorentags detaillierte Einblicke in seine Umsatzstruktur gegeben. CEO Daniel Wall brach damit mit der bisherigen Tradition der Zurückhaltung gegenüber Analysten. Warum dieser Strategiewechsel vollzogen wurde, liegt am Wunsch nach mehr Transparenz für Investoren. Die Offenlegung der Umsatzanteile ermöglicht eine bessere Bewertung der Marktposition des Unternehmens im Bereich der Frachtvermittlung.",
-     "quellen": [
-      {
-       "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares"
-      }
-     ]
+     "titel": "Massive Investitionen in die Rhein-Infrastruktur geplant",
+     "text": "Umweltminister Schneider fordert erhebliche Investitionen in die Wasserinfrastruktur, um dem Rhein mehr Platz zu geben. Warum? Niedrige Pegelstände im Sommer führten zu signifikanten Wirtschaftsschäden durch beeinträchtigte Lieferketten auf dem Wasserweg. Folgen: Durch den Umbau soll die logistische Zuverlässigkeit des Rheins auch bei extremen Wetterlagen langfristig gesichert werden.",
+     "quellen": []
     }
    ],
    "fehler": null
@@ -133,110 +120,116 @@
    "name": "Politik",
    "meldungen": [
     {
-     "titel": "Kontroverse um Rentenreform-Entwurf von Minister Schweitzer",
-     "text": "Arbeitsminister Schweitzer hat einen Entwurf zur Rentenreform vorgelegt, der die Beibehaltung der abschlagsfreien Rente nach 45 Beitragsjahren vorsieht. Die Union und Mitglieder der Rentenkommission kritisieren den Plan scharf als nicht nachhaltig und als zusätzliche Belastung für die junge Generation. Schweitzer verteidigt den Entwurf als notwendige Stabilisierung der Beiträge für langjährig Beschäftigte. Die Folge sind tiefe politische Gräben über die zukünftige Finanzierbarkeit des Rentensystems.",
+     "titel": "Richtungsstreit und Austritte beim BSW-Parteitag",
+     "text": "Auf dem Bundesparteitag des BSW hat Sahra Wagenknecht eine Öffnung für die Zusammenarbeit mit der AfD durchgesetzt, was zu massiven internen Spannungen führte. Warum? Ein Antrag zur klaren Abgrenzung von der AfD fand keine Mehrheit, da die Parteispitze mehr strategischen Spielraum fordert. Folgen: Rund 30 Mitglieder, darunter Mitgründer Ernst, traten aus Protest aus; zudem gibt es widersprüchliche Reaktionen, da die AfD das BSW trotz der Annäherung als „mausetot“ bezeichnet.",
      "quellen": [
       {
        "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html"
+       "url": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html"
       },
       {
        "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-interview-100.html"
+       "url": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html"
       },
       {
        "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-100.html"
+       "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
       },
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-arbeitsministerium-100.html"
-      },
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-rentenkommission-schweitzer-vorschlaege-kritik-union-li.3587609"
-      },
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-schweitzer-rente-mit-63-spd-gesetzentwurf-reaktionen-li.3473361"
-      }
-     ]
-    },
-    {
-     "titel": "Spritpreisdeckel soll ab Januar 2027 gelten",
-     "text": "Die Bundesregierung plant die Einführung eines Spritpreisdeckels, der ab Anfang 2027 den auslaufenden Tankrabatt ersetzen soll. Ein entsprechender Entwurf sieht werktäglich berechnete Höchstpreise für Super und Diesel vor, wobei Ausnahmen für Autobahntankstellen möglich sind. Bei Nichteinhaltung drohen den Betreibern Bußgelder. Ziel ist es, die Verbraucher vor extremen Preissprüngen zu schützen, was jedoch zu administrativen Herausforderungen für Tankstellenbetreiber führen könnte.",
-     "quellen": [
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entwurf-kabinett-100.html"
-      },
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/bundesregierung-spritpreisdeckel-2027-tanken-hoechstpreise-li.3587637"
-      }
-     ]
-    },
-    {
-     "titel": "Bundestag beschließt Senkung der Stromsteuer und neue Zuckersteuer",
-     "text": "Der Bundestag hat eine einjährige Senkung der Stromsteuer beschlossen, um die Energiekosten für Verbraucher und Industrie zu dämpfen. Gleichzeitig wurde die Einführung einer Zuckersteuer auf Getränke sowie eine Erhöhung der Abgaben auf hochprozentigen Alkohol verabschiedet. Diese Maßnahmen dienen der Gesundheitsprävention und der Gegenfinanzierung des Haushalts. Die Folge werden steigende Preise für zuckerhaltige Softdrinks und alkoholische Mischgetränke sein.",
-     "quellen": [
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-zuckersteuer-stromsteuer-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Eskalation beim BSW über Umgang mit der AfD",
-     "text": "Auf dem Parteitag des Bündnis Sahra Wagenknecht (BSW) in Dresden ist ein heftiger Streit über die Zusammenarbeit mit der AfD ausgebrochen. Während Parteichef Fabio de Masi für mehr Spielraum bei Kooperationen warb, forderte eine Minderheit eine strikte Abgrenzung. In der Folge traten mehrere Delegierte und Gründungsmitglieder unter Protest aus der Partei aus. Dies schwächt die Geschlossenheit der jungen Partei und erschwert die künftige Regierungsbildung in den Bundesländern.",
-     "quellen": [
       {
        "name": "Tagesschau Inland",
        "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html"
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/bsw-parteitag-dresden-afd-sahra-wagenknecht-abgrenzung-zusammenarbeit-klaus-ernst-austritte-li.3587237"
+       "url": "https://www.sueddeutsche.de/politik/bsw-sahra-wagenknecht-parteitag-afd-klaus-ernst-li.3587241"
       }
      ]
     },
     {
-     "titel": "Datenleak offenbart hohe russische Verluste im Ukraine-Krieg",
-     "text": "Ein Hackerangriff auf die russische Statistikbehörde hat Einblicke in das wahre Ausmaß der militärischen Verluste Russlands ermöglicht. Die geleakten Daten deuten auf Hunderttausende getötete Soldaten hin, was weit über den offiziellen Angaben des Kremls liegt. Warum diese Zahlen unter Verschluss gehalten wurden, liegt in der Sorge vor innenpolitischen Unruhen begründet. Die Veröffentlichung könnte den Druck auf die russische Führung erhöhen und die internationale Wahrnehmung des Konflikts beeinflussen.",
+     "titel": "Widerstand gegen Rentenreform von Minister Schweitzer",
+     "text": "Die Union kritisiert die Rentenpläne von Arbeitsminister Alexander Schweitzer scharf und fordert Korrekturen im Sinne der Generationengerechtigkeit. Warum? Der Minister wählte einen ungewöhnlichen Weg zur Einbringung des Gesetzes, was den Koalitionsstreit neu entfacht hat. Folgen: Während die SPD den Entwurf als „klugen Kompromiss“ verteidigt, droht das Vorhaben am wachsenden Widerstand im Parlament zu scheitern.",
      "quellen": [
       {
-       "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html"
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/rentenreform-union-alexander-schweitzer-fruehrente-nachhaltigkeitsfaktor-li.3587856"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/alexander-schweitzer-rentenreform-alleingang-gesetzentwurf-aerger-koalition-li.3587851"
       }
      ]
     },
     {
-     "titel": "Schweiz stimmt über Lockerung von Waffenexporten ab",
-     "text": "In der Schweiz findet eine Volksabstimmung darüber statt, ob Rüstungsgüter künftig einfacher ins Ausland verkauft werden dürfen. Die Regierung argumentiert, dass die bisherigen strengen Vorgaben die nationale Sicherheit und die heimische Industrie schwächen. Kritiker befürchten hingegen, dass Schweizer Waffen in Konfliktgebieten landen könnten. Das Ergebnis wird maßgeblich über die künftige Ausrichtung der Schweizer Außen- und Sicherheitspolitik entscheiden.",
+     "titel": "Schweiz lockert Rüstungsexportregeln per Volksabstimmung",
+     "text": "In einem Referendum haben die Schweizer Bürger für eine Lockerung der strengen Ausfuhrbestimmungen für Kriegsmaterial gestimmt. Warum? Die Regierung argumentierte, dass die bisherigen Regeln die nationale Sicherheit und die Wettbewerbsfähigkeit der heimischen Industrie schwächen. Folgen: Die Schweiz kann nun einfacher Waffen exportieren, wobei Lieferungen an die Ukraine weiterhin ausgeschlossen bleiben, was die Debatte über die Neutralität des Landes befeuert.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
        "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/schweiz-waffenexporte-ruestungsmaterial-referendum-abstimmung-li.3587047"
       }
      ]
     },
     {
-     "titel": "Extreme Treibstoffkrise in Malawi durch Devisenmangel",
-     "text": "Malawi leidet unter einer massiven Treibstoffknappheit, die durch schwache Einnahmen aus dem Tabakexport und die angespannte Lage an der Straße von Hormus verschärft wird. Dem Land fehlen die notwendigen Devisen, um Importe zu finanzieren, was den Alltag und die Wirtschaft nahezu zum Erliegen bringt. Die Krise zeigt die hohe Abhängigkeit fragiler Volkswirtschaften von globalen Handelswegen und Rohstoffpreisen. Die Folge ist eine drohende humanitäre Notlage in weiten Teilen des Landes.",
+     "titel": "Massenproteste in Georgien gegen Russland-Kurs",
+     "text": "Zehntausende Menschen demonstrieren in Georgien gegen die Regierung und für eine Annäherung an die Europäische Union. Warum? Die Bevölkerung befürchtet nach der umstrittenen Wahl vor zwei Jahren eine verstärkte Ausrichtung des Landes nach Russland. Folgen: Die Regierung droht mit dem Verbot pro-europäischer Oppositionsparteien, was die politische Krise im Land weiter verschärft.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html"
+       "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html"
+      },
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
       }
      ]
     },
     {
-     "titel": "US-Militär beschießt Frachter im Golf von Oman",
-     "text": "Die US-Marine hat im Golf von Oman ein Handelsschiff beschossen, das versucht haben soll, eine Blockade iranischer Häfen zu durchbrechen. Das Schiff wurde manövrierunfähig geschossen, wobei die Besatzung nach US-Angaben unverletzt blieb. Ursache ist die Durchsetzung von Sanktionen gegen den Iran durch das US-Militär. Dieser Vorfall verschärft die Spannungen in der strategisch wichtigen Seestraße und erhöht das Risiko für die zivile Schifffahrt in der Region.",
+     "titel": "Netanjahu bietet Rivalen Eisenkot Rotation im Premier-Amt an",
+     "text": "Der israelische Ministerpräsident Benjamin Netanjahu hat Gadi Eisenkot die erste Rotation im Amt des Regierungschefs in einer möglichen Großen Koalition angeboten. Warum? Netanjahu versucht nach unklaren Wahlergebnissen, durch Kompromisse mit Rivalen an der Macht zu bleiben. Folgen: Die Regierungsbildung bleibt volatil, da Eisenkot noch offen lässt, mit welchen Partnern er eine stabile Koalition bilden will.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html"
+       "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-regierungsbildung-2026-li.3587125"
+      }
+     ]
+    },
+    {
+     "titel": "Knappes Rennen bei Parlamentswahlen in Spanien erwartet",
+     "text": "In Spanien findet eine Parlamentswahl statt, bei der die rechtspopulistische Vox-Partei als Juniorpartner einer konservativen Regierung an die Macht kommen könnte. Warum? Zentrale Wahlthemen sind das Wirtschaftswachstum, die Wohnungsnot und die Migrationspolitik. Folgen: Ein Erfolg der Rechten könnte die politische Ausrichtung Spaniens innerhalb der EU grundlegend verändern.",
+     "quellen": [
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
+      },
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html"
+      }
+     ]
+    },
+    {
+     "titel": "Russische Angriffe stoppen ukrainische Stahlproduktion",
+     "text": "Gezielte russische Angriffe auf ukrainische Stahlwerke haben erstmals seit dem Ende der Sowjetunion zu einem vollständigen Produktionsstopp geführt. Warum? Die Zerstörung der industriellen Basis ist Teil der russischen Strategie, die wirtschaftliche Widerstandsfähigkeit der Ukraine zu brechen. Folgen: Es wächst die Sorge vor der Entstehung von „Zombie-Städten“, in denen die Bevölkerung durch den Verlust der Industrie ihre Lebensgrundlage verliert.",
+     "quellen": [
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html"
+      },
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html"
       }
      ]
     }
@@ -247,88 +240,84 @@
    "name": "KI und Technik",
    "meldungen": [
     {
-     "titel": "KI bedroht gängige Verschlüsselungssysteme",
-     "text": "Sicherheitsforscher und Institutionen wie die Bank of England warnen davor, dass neue KI-Modelle bald in der Lage sein könnten, heutige Verschlüsselungsstandards zu knacken. Informatikprofessoren fordern KI-Labore auf, brisante Durchbrüche in diesem Bereich vorerst zurückzuhalten, um die globale Finanzsicherheit nicht zu gefährden. Gleichzeitig wurde eine neue Skimming-Methode via WebRTC entdeckt, die Online-Händler bedroht. Die Folge ist ein dringender Bedarf an quantenresistenten und KI-sicheren Kryptografie-Lösungen.",
+     "titel": "Rheinmetall und Telekom planen europäische Palantir-Konkurrenz",
+     "text": "Rheinmetall und die Deutsche Telekom entwickeln gemeinsam eine Analysesoftware, um eine europäische Alternative zum US-Anbieter Palantir zu schaffen. Warum? Die Skepsis gegenüber US-Software wächst, während Palantir-Chef Alex Karp die technische Lage Deutschlands als „Desaster“ bezeichnet. Folgen: Das Projekt soll die digitale Souveränität Europas stärken und die Abhängigkeit von US-Sicherheitssoftware reduzieren.",
+     "quellen": [
+      {
+       "name": "Golem",
+       "url": "https://www.golem.de/news/digitale-souveraenitaet-fuer-palantir-chef-karp-ist-deutschland-ein-tech-desaster-2611-215788.html"
+      },
+      {
+       "name": "Golem",
+       "url": "https://www.golem.de/news/analysesoftware-rheinmetall-und-telekom-planen-palantir-konkurrenz-2611-215783.html"
+      }
+     ]
+    },
+    {
+     "titel": "Bundeswehr baut spezialisiertes Drohnenregiment auf",
+     "text": "Deutschland plant die rasche Einrichtung einer neuen Teilstreitkraft für Drohnen und weitreichende Marschflugkörper. Warum? Die Bundeswehr setzt dabei auf ukrainische Kampferfahrungen und moderne Technologie aus den USA. Folgen: Die militärische Schlagkraft soll durch die Integration autonomer Systeme und moderner Überwachungstechnik grundlegend modernisiert werden.",
      "quellen": [
       {
        "name": "heise online",
-       "url": "https://www.heise.de/news/Zum-Black-Friday-Kreditkarten-Skimming-via-WebRTC-entdeckt-11541584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      },
-      {
-       "name": "Golem",
-       "url": "https://www.golem.de/news/kryptografie-ki-labore-sollen-brisanten-durchbruch-zurueckhalten-2611-215780.html"
-      },
-      {
-       "name": "Golem",
-       "url": "https://www.golem.de/news/erneuerbare-energie-finnland-hat-zeiten-mit-negativen-strompreisen-minimiert-2611-215761.html"
-      },
-      {
-       "name": "Golem",
-       "url": "https://www.golem.de/news/anzeige-jetzt-amazon-essentials-entdecken-und-2-000-euro-mitnehmen-2611-215739.html"
+       "url": "https://www.heise.de/news/Drohnenregiment-Bundeswehr-setzt-auf-ukrainische-Kampferfahrung-und-US-Tech-11541810.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ]
     },
     {
-     "titel": "Telekom und Rheinmetall planen Aufklärungsplattform gegen Sabotage",
-     "text": "Die Deutsche Telekom und Rheinmetall wollen gemeinsam eine neue Plattform zum Schutz kritischer Infrastrukturen entwickeln. Das System soll Betreiber vor Cyberangriffen, Drohnen und physischer Sabotage warnen und tritt in direkte Konkurrenz zum US-Anbieter Palantir. Warum diese Kooperation zustande kam, liegt im wachsenden Bedürfnis nach europäischer Souveränität in Sicherheitsfragen. Die Folge könnte eine stärkere Vernetzung deutscher Sicherheits- und Technologiekonzerne sein.",
+     "titel": "Exportbeschränkte Nvidia-Chips in Shanghai entdeckt",
+     "text": "Trotz strenger US-Exportbeschränkungen sind Hochleistungs-KI-Beschleuniger der Blackwell-Serie von Nvidia in Shanghai aufgetaucht. Warum? Berichte über geschmuggelte Hardware und eine angebliche Affäre des Nvidia-CEOs mit einer Spionageverdächtigen belasten das Unternehmen. Folgen: Die Wirksamkeit internationaler Handelsbeschränkungen für kritische KI-Technologie steht massiv in der Kritik.",
      "quellen": [
       {
        "name": "heise online",
-       "url": "https://www.heise.de/news/Medienbericht-Telekom-und-Rheinmetall-wollen-Palantir-Konkurrenz-machen-11541409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+       "url": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ]
     },
     {
-     "titel": "Massiver Preisanstieg bei Festplatten",
-     "text": "Daten des Statistischen Bundesamtes belegen, dass die Preise für Festplatten innerhalb eines Jahres um 40,8 Prozent gestiegen sind. Dieser drastische Anstieg bei PC-Hardware belastet sowohl private Verbraucher als auch Unternehmen bei der IT-Beschaffung. Ursachen sind gestiegene Produktionskosten und eine veränderte Marktdynamik bei Speichermedien. Dies führt dazu, dass Investitionen in Speicherinfrastruktur deutlich teurer werden als im Vorjahr.",
+     "titel": "Iran nutzte offenbar Starlink für Angriffe auf US-Truppen",
+     "text": "Berichten zufolge hat das iranische Militär das Starlink-Satellitennetz von SpaceX genutzt, um Drohnen zu überwachen und Angriffe auf US-Truppen zu koordinieren. Warum? Trotz offizieller Beschränkungen greifen Kriegsparteien weltweit auf die private Satelliteninfrastruktur zu. Folgen: Elon Musk reagierte Berichten zufolge wütend auf die Zweckentfremdung, was die Debatte über die Kontrolle privater Tech-Infrastruktur in Konfliktzonen verschärft.",
      "quellen": [
       {
        "name": "Golem",
-       "url": "https://www.golem.de/news/verbraucherpreise-festplatten-kosten-40-8-prozent-mehr-als-vor-einem-jahr-2611-215776.html"
-      }
-     ]
-    },
-    {
-     "titel": "Pirelli entwickelt intelligente Reifen mit Sensorik",
-     "text": "Der Reifenhersteller Pirelli steht kurz vor der Serienreife von Reifen, die mittels integrierter Sensoren direkt mit der Fahrzeugelektronik kommunizieren. Die Sensoren messen Druck, Temperatur und den Zustand der Fahrbahn in Echtzeit und funken diese Daten an das Auto. Dies soll die Fahrsicherheit erhöhen und eine präzisere Steuerung der Assistenzsysteme ermöglichen. Die Folge ist eine weitere Digitalisierung der Fahrzeugkomponenten im Sinne des autonomen Fahrens.",
-     "quellen": [
-      {
-       "name": "Golem",
-       "url": "https://www.golem.de/news/pirelli-treibt-sensorik-voran-reifen-die-mit-dem-auto-sprechen-2611-215781.html"
-      }
-     ]
-    },
-    {
-     "titel": "Energie-Monitoring: Erneuerbare bei 55 Prozent",
-     "text": "Laut dem aktuellen Monitoringbericht der Bundesnetzagentur haben erneuerbare Energien in Deutschland einen Anteil von 55 Prozent erreicht. Trotz dieses Erfolgs der Energiewende nehmen Stromsperrungen aufgrund unbezahlter Rechnungen zu, was auf anhaltend hohe Endkundenpreise hindeutet. Finnland zeigt derweil, wie durch strukturelle Anpassungen negative Strompreise minimiert werden können. Die Folge für Deutschland bleibt ein Spannungsfeld zwischen Klimazielen und sozialer Verträglichkeit der Energiekosten.",
-     "quellen": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Energiemarkt-2026-Solar-boomt-doch-Grosshandelspreise-ziehen-wieder-an-11541379.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+       "url": "https://www.golem.de/news/datenschutz-smart-glasses-sollen-in-oesterreichs-schulen-verboten-werden-2611-215789.html"
       },
       {
        "name": "Golem",
-       "url": "https://www.golem.de/news/erneuerbare-energie-finnland-hat-zeiten-mit-negativen-strompreisen-minimiert-2611-215761.html"
+       "url": "https://www.golem.de/news/satelliteninternet-iran-hat-offenbar-musks-starlink-gegen-us-truppen-genutzt-2611-215785.html"
       }
      ]
     },
     {
-     "titel": "BYD präsentiert Elektro-Minivan mit hoher Reichweite",
-     "text": "Der chinesische Hersteller BYD hat einen neuen elektrischen Minivan angekündigt, der eine Reichweite von bis zu 900 Kilometern (559 Meilen) erzielen soll. Damit übertrifft das Fahrzeug aktuelle Konkurrenzmodelle wie den VW ID.Buzz deutlich. Warum diese hohe Reichweite möglich ist, liegt an der effizienten Nutzung des Bauraums für größere Batterien. Dies könnte den Druck auf europäische Automobilhersteller im Segment der elektrischen Nutz- und Familienfahrzeuge massiv erhöhen.",
+     "titel": "VW-Tochter Elli startet bidirektionales Laden für Elektroautos",
+     "text": "Die VW-Tochter Elli bietet künftig eine bidirektionale DC-Wallbox an, die es ermöglicht, Strom aus dem Fahrzeugakku zurück ins Netz zu speisen. Warum? Elektroautos sollen als mobile Stromspeicher fungieren, wobei Nutzer durch einen Ansteckbonus von bis zu 720 Euro pro Jahr profitieren können. Folgen: Das System könnte die privaten Stromkosten senken und gleichzeitig zur Stabilisierung des öffentlichen Stromnetzes beitragen.",
      "quellen": [
       {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge"
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Bidirektionales-Laden-VW-Tochter-Elli-startet-Rueckspeise-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ]
     },
     {
-     "titel": "Gesundheitsbeschwerden bei neuen Macbook-Pro-Displays",
-     "text": "Nach dem Umstieg auf OLED-Displays beim neuen Macbook Pro mehren sich Nutzerberichte über Kopfschmerzen, Schwindel und Übelkeit. In Onlineforen wird über die Ursachen spekuliert, wobei die Art der Bildwiederholrate oder Lichtmodulation im Verdacht steht. Apple hat sich zu den Klagen bisher nicht offiziell geäußert. Für betroffene Nutzer bedeutet dies eine Einschränkung der Nutzbarkeit der teuren Hardware, was die Akzeptanz der OLED-Technologie in Laptops beeinträchtigen könnte.",
+     "titel": "Zunehmende Verbote für Smart Glasses in Kliniken und Schulen",
+     "text": "Immer mehr medizinische Einrichtungen und nun auch österreichische Schulen planen Verbote für smarte Kamerabrillen wie die Ray-Ban Meta. Warum? Massive Datenschutzbedenken wegen heimlicher Bild- und Tonaufnahmen führen zu diesen restriktiven Maßnahmen. Folgen: Die Nutzung von Wearables mit integrierter Kamera wird in sensiblen öffentlichen und sozialen Räumen ab 2027 stark reglementiert.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      },
+      {
+       "name": "Golem",
+       "url": "https://www.golem.de/news/datenschutz-smart-glasses-sollen-in-oesterreichs-schulen-verboten-werden-2611-215789.html"
+      }
+     ]
+    },
+    {
+     "titel": "Behörden stoppen ungenehmigten Google-Rechenzentrumsbau",
+     "text": "Belgische Behörden haben die Baustelle für ein neues Google-Rechenzentrum bei Charleroi stillgelegt. Warum? Der Rohbau wurde bereits fertiggestellt, obwohl die erforderlichen Baugenehmigungen noch nicht vollständig vorlagen. Folgen: Das Projekt verzögert sich auf unbestimmte Zeit, was die Infrastrukturpläne von Google in Europa behindert.",
      "quellen": [
       {
        "name": "Golem",
-       "url": "https://www.golem.de/news/neues-macbook-pro-loest-apples-oled-display-kopfschmerzen-aus-2611-215779.html"
+       "url": "https://www.golem.de/news/rechenzentrum-behoerden-stoppen-ungenehmigten-google-neubau-2611-215786.html"
       }
      ]
     }
