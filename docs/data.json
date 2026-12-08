@@ -1,24 +1,423 @@
 {
- "erstellt": "2026-12-07T16:45:09.210418+00:00",
+ "erstellt": "2026-12-08T16:19:00.042225+00:00",
  "themen": [
   {
    "name": "Wirtschaft",
-   "meldungen": [],
+   "meldungen": [
+    {
+     "titel": "Massiver Anstieg der Insolvenzen in Deutschland",
+     "text": "Die Zahl der Unternehmenspleiten in Deutschland hat den höchsten Stand seit 2014 erreicht und trifft nahezu alle Branchen gleichermaßen. Ursächlich hierfür sind die anhaltend hohen Kosten sowie zunehmend schwierige Finanzierungsbedingungen für Betriebe. Infolgedessen stehen Hunderttausende Arbeitsplätze auf dem Spiel, wobei auch junge Unternehmen verstärkt von finanziellen Schieflagen betroffen sind. Experten raten Firmen, sich frühzeitig gegen Krisen zu wappnen, um die Existenz zu sichern.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/pleiten-firmen-unternehmen-deutschland-li.3592806"
+      }
+     ]
+    },
+    {
+     "titel": "Audi plant massiven Stellenabbau und US-Expansion",
+     "text": "Der Automobilhersteller Audi plant, im US-Bundesstaat Georgia Milliarden zu investieren, während in Deutschland bis zu 12.500 Stellen wegfallen könnten. Zwar soll das Werk in Neckarsulm erhalten bleiben, dies ist jedoch an strikte Kostensenkungen geknüpft. Hintergrund der Entscheidung sind schlechte Geschäfte auf dem chinesischen Markt und der Versuch, unter der US-Regierung von Donald Trump neue Absatzwege zu sichern. Es besteht jedoch ein interner Konflikt: Während Neckarsulm als gesichert gilt, wirft der Betriebsrat dem Vorstand eine unzulässige 'Doppelzusage' für den Nachfolger des Q4 e-tron vor, der angeblich auch dem Werk Zwickau versprochen wurde.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/audi-gernot-doellner-georgia-usa-stellenabbau-li.3591040"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/audi-usa-stellenabbau-neckarsulm-georgia-li.3591978"
+      }
+     ]
+    },
+    {
+     "titel": "Krise in der Chemie- und Pharmaindustrie verschärft sich",
+     "text": "Die deutsche Chemie- und Pharmaindustrie verzeichnet im vierten Jahr in Folge einen Produktionsrückgang, wobei die Anlagen 2026 zu weniger als 75 Prozent ausgelastet waren. Aufgrund dieser anhaltenden Schwächephase fallen in der Branche kontinuierlich Stellen weg. Die Ursachen liegen in strukturellen Problemen und einem schwierigen Marktumfeld, das die Wettbewerbsfähigkeit der deutschen Standorte belastet. Eine kurzfristige Erholung der Produktion ist derzeit nicht in Sicht.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Thyssenkrupp rechnet mit anhaltend schwierigen Bedingungen",
+     "text": "Der Industriekonzern Thyssenkrupp stellt sich für das neue Geschäftsjahr auf weiterhin belastende Marktbedingungen ein, obwohl sich die kriselnde Stahlsparte zuletzt leicht stabilisierte. Um das Ergebnis zu stützen, setzt Konzernchef Miguel López auf ein umfassendes Restrukturierungsprogramm und damit verbundene Einsparungen. López warnte zudem öffentlich vor der Aufopferung demokratischer Werte durch den Aufstieg der AfD. Aktionäre zeigten sich von dem verhaltenen Geschäftsausblick enttäuscht.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/thyssenkrupp-jahreszahlen-ausblick-100.html"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/thyssenkrupp-lopez-stahl-ausblick-afd-li.3592717"
+      }
+     ]
+    },
+    {
+     "titel": "KI-Boom sorgt für Chip-Engpässe und Rekordüberschüsse in China",
+     "text": "Während China aufgrund der weltweiten Nachfrage nach KI-Elektronik auf einen Rekordwert beim Handelsüberschuss zusteuert, leidet die deutsche Elektroindustrie unter massiven Engpässen bei Mikrochips. Diese Knappheit bremst deutsche Unternehmen aus, die eigentlich als Treiber der heimischen Wirtschaft vom KI-Trend profitieren könnten. Gleichzeitig versuchen chinesische Akteure, US-Handelssanktionen zu umgehen, indem sie KI-Chips über europäische Routen schmuggeln. Die steigenden Preise für Elektronik verstärken die globale Marktdynamik zusätzlich.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html"
+      },
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "titel": "Verfassungsgericht kippt Steuerregelung für Aktienverluste",
+     "text": "Das Bundesverfassungsgericht hat die bisherige steuerliche Behandlung von Aktienverlusten für grundgesetzwidrig erklärt. Bisher konnten Verluste aus Aktienverkäufen nur sehr eingeschränkt mit anderen Gewinnen verrechnet werden, was die Richter als Verstoß gegen den Gleichheitssatz werten. Der Gesetzgeber ist nun verpflichtet, innerhalb der nächsten zwölf Monate eine Neuregelung zu schaffen. Für Anleger bedeutet dies künftig eine leichtere steuerliche Verrechnung ihrer Verluste.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/aktien-verkaufen-steuern-verluste-fonds-entscheidung-anleger-li.3592905"
+      }
+     ]
+    },
+    {
+     "titel": "Nvidia-Chef Huang unter politischem und internem Druck",
+     "text": "Jensen Huang, Chef des Chip-Giganten Nvidia, steht wegen Spenden für ein Bauprojekt von US-Präsident Trump am Weißen Haus in der Kritik. Zudem gibt es erhebliche interne Spannungen: Der Nvidia-Chefjurist widersprach Huang in einer Befragung vor dem Kongress in wesentlichen Punkten. Zusätzlich sieht sich das Unternehmen mit Klagen von Investoren konfrontiert. Trotz dieser Turbulenzen stabilisierten sich die Tech-Aktien an der Wall Street nach einer Phase hoher Volatilität zuletzt wieder.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/nvidia-jensen-huang-chefjurist-tim-teter-kongress-li.3592791"
+      },
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "titel": "Cyberangriffe auf Munich Re und Nestlé",
+     "text": "Große internationale Konzerne sind erneut Ziel von Hackerangriffen geworden, darunter der Rückversicherer Munich Re. Auch der Schweizer Nahrungsmittelhersteller Nestlé prüft derzeit Hinweise auf eine mögliche Cyberattacke. Die Vorfälle unterstreichen die wachsende Bedrohung für die globale Wirtschaft durch digitale Kriminalität. Details zum Ausmaß des Schadens oder zum Diebstahl sensibler Daten wurden von den betroffenen Unternehmen noch nicht vollständig kommuniziert.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"
+      }
+     ]
+    }
+   ],
    "fehler": null
   },
   {
    "name": "Logistik",
-   "meldungen": [],
+   "meldungen": [
+    {
+     "titel": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen teilweise lahm",
+     "text": "Ein Brand in einer Wasserstoff-Pipeline im Hafen von Rotterdam hat zu weiträumigen Absperrungen im wichtigsten europäischen Logistikhub geführt. Während der Schiffsverkehr kaum beeinträchtigt war, kam der Abtransport von Waren per Lkw und Zug vollständig zum Erliegen. Die Sperrungen verursachten erhebliche Verzögerungen in den Hinterlandverbindungen. Die Ursache des Feuers und die Dauer der Reparaturarbeiten sind noch Gegenstand der Untersuchungen.",
+     "quellen": []
+    },
+    {
+     "titel": "Amazon Shipping kündigt Preiserhöhungen für 2027 an",
+     "text": "Der Paketdienst Amazon Shipping wird zum 5. Januar 2027 seine Versandraten und Zuschläge erhöhen. Branchenexperten sehen darin eine Angleichung an die Preisstrategien der Konkurrenten FedEx und UPS, die ebenfalls Erhöhungen planen. Ziel der Maßnahme ist die Kompensation steigender Betriebskosten im Logistiknetzwerk. Für Versender bedeutet dies eine weitere Verteuerung der Paketlogistik zu Beginn des neuen Jahres.",
+     "quellen": [
+      {
+       "name": "Supply Chain Dive",
+       "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/"
+      }
+     ]
+    },
+    {
+     "titel": "FedEx modernisiert Frachterflotte mit Boeing 777F",
+     "text": "Im Zuge der Ausmusterung der veralteten MD-11-Flotte erwirbt FedEx 16 neue Frachtflugzeuge vom Typ Boeing 777F. Die Auslieferung der Maschinen soll bis zum Jahr 2029 abgeschlossen sein. Durch die moderneren Flugzeuge will der Logistikkonzern seine Kapazitäten für Expresslieferungen erhöhen und gleichzeitig die Treibstoffeffizienz verbessern. Dies ist Teil einer langfristigen Strategie zur Optimierung des globalen Luftfrachtnetzwerks.",
+     "quellen": [
+      {
+       "name": "Supply Chain Dive",
+       "url": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/"
+      }
+     ]
+    },
+    {
+     "titel": "Frühes Neujahrsfest in China belastet Lieferketten im ersten Quartal",
+     "text": "Das bevorstehende chinesische Neujahrsfest (Jahr der Feuer-Ziege) liegt 2027 ungewöhnlich früh, was den Zeitraum für Produktion und Verschiffung stark komprimiert. Experten warnen davor, dass Shippers bereits im ersten Quartal massiv um freie Kapazitäten konkurrieren müssen. Die verkürzten Vorlaufzeiten könnten zu Engpässen und steigenden Frachtraten führen. Unternehmen werden dazu angehalten, ihre Buchungen frühzeitig zu planen, um Verzögerungen zu vermeiden.",
+     "quellen": [
+      {
+       "name": "Supply Chain Dive",
+       "url": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/"
+      }
+     ]
+    },
+    {
+     "titel": "USPS erwartet steigende Paketumsätze bei wachsendem Gesamtverlust",
+     "text": "Die US-Postbehörde USPS prognostiziert für das Geschäftsjahr 2027 ein Umsatzwachstum, das primär durch das Paketgeschäft getrieben wird. Trotz geplanter Preiserhöhungen wird jedoch ein insgesamt höherer Nettoverlust erwartet. Weltweit zeigt sich der Trend, dass E-Commerce-Pakete den Briefversand als Haupteinnahmequelle abgelöst haben, wenngleich das Wachstum der Paketvolumina 2025 erstmals abflachte. Die USPS setzt zur Stabilisierung weiterhin auf aggressive Preissteigerungen im Paketsegment.",
+     "quellen": [
+      {
+       "name": "Supply Chain Dive",
+       "url": "https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/"
+      },
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows"
+      }
+     ]
+    },
+    {
+     "titel": "KI-Agenten übernehmen Steuerung in Warenlagern",
+     "text": "Eine Umfrage unter fast 2.000 Logistikmanagern zeigt, dass KI-Agenten bereits eigenständig über Warenbestände und Aufgabenpriorisierungen entscheiden, oft ohne menschliche Freigabe. Diese Systeme optimieren den Materialfluss und die Datenverwaltung in Echtzeit. Unternehmen wie Gordon Food Service nutzen zudem KI-gesteuerte Terminplanung, um Engpässe im Yard Management zu beseitigen. Ziel ist es, die Effizienz an den Laderampen zu steigern und von statischen, papierbasierten Prozessen wegzukommen.",
+     "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/fixing-the-yard-management-bottleneck"
+      },
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory"
+      }
+     ]
+    },
+    {
+     "titel": "Strukturwandel im Freight Brokerage und Ende der 'Goldenen Ära'",
+     "text": "Die Ära der rasant skalierenden Freight-Brokerage-Startups gilt als beendet, da sich der Markt zunehmend konsolidiert. Von etwa 25.000 Brokern erreichen heute nur noch 850 einen Bruttoumsatz von über 35 Millionen US-Dollar. Skaleneffekte, Netzdichte und professionelle Beschaffungsstrategien haben das Geschäftsmodell dauerhaft verändert. Gleichzeitig bricht die Korrelation zwischen Spotraten und Tender-Ablehnungen auf, da Verlader den Spotmarkt vermehrt als primäre Option nutzen.",
+     "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/spot-rates-vs-tender-rejections-the-gap-explained"
+      },
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/the-golden-age-of-freight-brokerage-is-dead"
+      }
+     ]
+    },
+    {
+     "titel": "Sicherheitsrisiko durch Manipulation von elektronischen Fahrtenbüchern",
+     "text": "Eine Studie der Commercial Vehicle Safety Alliance (CVSA) belegt einen direkten Zusammenhang zwischen der Manipulation von Electronic Logging Devices (ELD) und erhöhten Unfallzahlen. Transportunternehmen, bei denen Manipulationen an den digitalen Fahrtenbüchern festgestellt wurden, weisen eine um 55,7 Prozent höhere geschätzte Unfallrate auf als rechtstreue Betriebe. Die Ergebnisse verdeutlichen die Bedeutung der Einhaltung von Ruhezeiten für die Verkehrssicherheit im Schwerlastverkehr.",
+     "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds"
+      }
+     ]
+    }
+   ],
    "fehler": null
   },
   {
    "name": "Politik",
-   "meldungen": [],
+   "meldungen": [
+    {
+     "titel": "Historische Zäsur: Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt",
+     "text": "Ulrich Siegmund (AfD) wurde im zweiten Wahlgang zum Ministerpräsidenten von Sachsen-Anhalt gewählt. Er erhielt 44 Stimmen und damit fünf mehr, als seine Fraktion Abgeordnete stellt, was auf Unterstützer aus anderen Lagern hindeutet. Bundespräsident Steinmeier mahnte Siegmund zur Verfassungstreue, während Kanzler Merz von einer 'tiefen Zäsur' sprach. Internationale Medien bewerten die Wahl als historischen Bruch und Ende politischer Tabus in Deutschland. Siegmund ernannte bereits sein Kabinett, dem unter anderem der ehemalige Thüringer CDU-Chef Mohring angehört.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
+      },
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
+      },
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html"
+      },
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/ulrich-siegmund-afd-sachsen-anhalt-ministerpraesident-rechtsextremismus-li.3592383"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-siegmund-afd-cdu-spd-li.3591920"
+      }
+     ]
+    },
+    {
+     "titel": "Trump droht mit Truppenabzug aus Europa bei Haushaltsstopp",
+     "text": "US-Präsident Donald Trump hat mit dem Abzug amerikanischer Truppen aus Europa gedroht, falls es im US-Kongress bis Freitag zu keiner Einigung über den neuen Haushalt kommt. Ein drohender Regierungsstillstand (Shutdown) wird als Druckmittel in den Verhandlungen zwischen Republikanern und Demokraten genutzt. Die Drohung sorgt für erhebliche Unruhe unter den europäischen NATO-Partnern. Derzeit verhandeln beide Parteien unter Hochdruck, um den Shutdown und die damit verbundenen Konsequenzen abzuwenden.",
+     "quellen": [
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Verzögerung beim Rentenpaket – Kapitalrente ab 2028 geplant",
+     "text": "Die schwarz-rote Koalition hat den ursprünglichen Zeitplan für das Rentenpaket gekippt, eine Kabinettsentscheidung vor Weihnachten wird nicht mehr angestrebt. Dennoch gibt es eine Einigung über die Einführung der sogenannten Kapitalrente, die ab dem Jahr 2028 starten soll. Ziel der Reform ist die langfristige Stabilisierung des Rentenniveaus durch eine zusätzliche kapitalgedeckte Säule. Die Verschiebung des Gesamtpakets resultiert aus noch ausstehenden Abstimmungen innerhalb der Koalition.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
+      }
+     ]
+    },
+    {
+     "titel": "NATO schätzt russische Verluste auf 700.000 Soldaten",
+     "text": "NATO-Generalsekretär Mark Rutte geht davon aus, dass seit Beginn des Krieges gegen die Ukraine etwa 700.000 russische Soldaten gefallen sind. Offizielle Zahlen von russischer oder ukrainischer Seite liegen weiterhin nicht vor. Trotz der hohen Verluste sieht Rutte derzeit keine Basis für baldige Friedensverhandlungen. Russland nutzt derweil verstärkt Landwege im Süden der Ukraine für die Versorgung von Militär und Bevölkerung, da die Kertsch-Brücke zerstört wurde und Moskau keine alternative Lösung für die logistischen Probleme findet.",
+     "quellen": [
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/projekte/artikel/politik/russland-ukraine-kertsch-bruecke-krim-russischer-strassen-und-eisenbaubau-ukrainische-drohnenangriffe-e972019/"
+      }
+     ]
+    },
+    {
+     "titel": "Großbritannien plant Social-Media-Verbot für unter 16-Jährige",
+     "text": "Die britische Regierung beabsichtigt, ab Mai 2027 ein gesetzliches Verbot von sozialen Medien für Jugendliche unter 16 Jahren einzuführen. Das Gesetz sieht nur wenige Ausnahmen vor und soll den Schutz Minderjähriger im digitalen Raum stärken. Ähnliche Pläne wurden bereits seit längerer Zeit diskutiert und nun konkretisiert. Die Maßnahme ist Teil einer breiteren Strategie zur Regulierung von Tech-Plattformen und zum Schutz der psychischen Gesundheit junger Menschen.",
+     "quellen": [
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "AOC kandidiert 2028 für den US-Senat",
+     "text": "Die demokratische Kongressabgeordnete Alexandria Ocasio-Cortez hat angekündigt, sich 2028 um den Senatssitz von Chuck Schumer zu bewerben. Mit dieser Entscheidung erteilt sie Spekulationen über eine mögliche Präsidentschaftskandidatur eine Absage. Ihre offizielle Kampagne soll nach den kommenden Feiertagen starten. Der Schritt wird als strategische Neuausrichtung innerhalb der linksprogressiven Strömung der Demokraten gewertet.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/news-sachsen-anhalt-ministerpraesident-siegmund-afd-verbot-nvidia-li.3593087"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-ocasio-cortez-chuck-schumer-senat-li.3588754"
+      }
+     ]
+    },
+    {
+     "titel": "Richtungsstreit beim Mercosur-Gipfel in Montevideo",
+     "text": "Auf dem Gipfeltreffen des südamerikanischen Wirtschaftsbündnisses Mercosur ist ein offener Streit über die künftige Handelsstrategie ausgebrochen. Während Argentinien und Uruguay auf individuelle Handelsabkommen mit Drittstaaten drängen, fordert Brasilien weiterhin geschlossene, gemeinsame Lösungen des Blocks. Dieser Richtungsstreit erschwert die Verhandlungen über internationale Freihandelsverträge, insbesondere mit der EU. Eine Einigung auf einen gemeinsamen Takt konnte in Montevideo bislang nicht erzielt werden.",
+     "quellen": [
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Länder prüfen Erfolgsaussichten für AfD-Verbot",
+     "text": "Mehrere deutsche Bundesländer haben eine Arbeitsgruppe eingesetzt, um die Erfolgsaussichten eines Verbotsantrags gegen die AfD beim Bundesverfassungsgericht zu prüfen. Dabei sollen auch alternative Maßnahmen untersucht werden, um der Partei entgegenzuwirken. Nicht alle Bundesländer beteiligen sich an diesem Vorstoß, was die Uneinigkeit über den richtigen Umgang mit der als rechtsextrem eingestuften Partei widerspiegelt. Die Initiative folgt auf die jüngsten Wahlerfolge der AfD auf kommunaler und Landesebene.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/afd-verbotsverfahren-bundesrat-bund-laender-arbeitsgruppe-li.3592851"
+      }
+     ]
+    }
+   ],
    "fehler": null
   },
   {
    "name": "KI und Technik",
-   "meldungen": [],
+   "meldungen": [
+    {
+     "titel": "New York Times verklagt SpaceX wegen Urheberrechtsverletzung",
+     "text": "Die New York Times hat vor einem Bundesgericht in San Francisco Klage gegen Elon Musks Unternehmen SpaceX eingereicht. Der Vorwurf lautet, dass Nachrichtentexte der Zeitung unrechtmäßig zum Training und Betrieb des KI-Chatbots 'Grok' verwendet wurden. Laut Klageschrift gibt Grok Inhalte der Zeitung teils wortwörtlich wieder, ohne dafür eine Lizenz zu besitzen. SpaceX bewirbt den Chatbot zudem explizit als aktuelle Nachrichtenquelle, was die Zeitung als direkte geschäftliche Schädigung ansieht.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+      }
+     ]
+    },
+    {
+     "titel": "EU stuft AWS und Azure als Gatekeeper für Cloud-Dienste ein",
+     "text": "Im Rahmen des Digital Markets Act (DMA) hat die EU-Kommission die Cloud-Dienste von Amazon (AWS) und Microsoft (Azure) als sogenannte Gatekeeper klassifiziert. Die Unternehmen haben nun sechs Monate Zeit, ihre Dienste an die strengen Wettbewerbsvorgaben anzupassen, um faire Marktbedingungen zu gewährleisten. Amazon hat bereits angekündigt, rechtlich gegen diese Einstufung vorzugehen. Die Regulierung zielt darauf ab, die Marktmacht der Tech-Giganten im Cloud-Sektor zu begrenzen.",
+     "quellen": [
+      {
+       "name": "Golem",
+       "url": "https://www.golem.de/news/eu-cloudregulierung-aws-und-azure-werden-erste-gatekeeper-2612-216147.html"
+      }
+     ]
+    },
+    {
+     "titel": "Massiver Cyberangriff auf Ionos betrifft zahlreiche Konzernteile",
+     "text": "Der Internetdienstleister Ionos wurde Ziel einer schwerwiegenden Cyberattacke, deren Ausmaß erst nach und nach vollständig bekannt wird. Laut Unternehmensangaben sind zahlreiche Konzernbereiche von dem Vorfall betroffen. Die technischen Details der Attacke deuten auf eine hohe Professionalität der Angreifer hin. Ionos arbeitet derzeit an der Wiederherstellung der betroffenen Systeme und der Sicherung der Kundendaten, während die Ermittlungen zur Herkunft des Angriffs andauern.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "titel": "Amazon testet vierbeinige Lieferroboter für die 'letzte Meile'",
+     "text": "Amazon führt derzeit Feldtests mit einem vierbeinigen Roboter durch, der Pakete von einem am Straßenrand geparkten Lieferwagen direkt bis zur Haustür der Kunden transportiert. Diese Technologie soll die menschlichen Zusteller entlasten und ihnen mehr Zeit für komplexe Aufgaben verschaffen. Während Amazon bereits Drohnen für Lieferungen in Gärten einsetzt, zielt der neue Roboter auf die Überwindung von Hindernissen wie Treppenstufen ab. Die Tests sind Teil einer umfassenden Automatisierungsstrategie in der Paketzustellung.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr"
+      }
+     ]
+    },
+    {
+     "titel": "Nothing stellt KI-Ohrhörer 'Ear (Note)' vor",
+     "text": "Das Technologieunternehmen Nothing hat mit dem 'Ear (Note)' ein Gadget präsentiert, das speziell für KI-Anwendungen entwickelt wurde. Die Ohrhörer sind in der Lage, Gespräche und Meetings in Echtzeit aufzuzeichnen und automatisch zu transkribieren. Damit reiht sich das Produkt in eine neue Kategorie von 'Meeting-Recordern' ein, die den Alltag durch automatisierte Protokollierung erleichtern sollen. Das Case dient dabei als zentrale Steuereinheit für die Aufnahmefunktionen.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+      }
+     ]
+    },
+    {
+     "titel": "Lego produziert erstmals 3D-gedruckte Steine mit Mechanik",
+     "text": "Die Lego-Gruppe hat begonnen, Bausteine auszuliefern, die mittels 3D-Druck hergestellt werden und integrierte, bewegliche Mechanismen enthalten. Die Teile werden aus Kunststoff gefertigt, der mithilfe von Lasern verschmolzen wird, was die Produktion komplexer Bauteile wie eines funktionierenden Uhr-Getriebes ermöglicht. Dies stellt eine technologische Neuerung für das Unternehmen dar, das bisher primär auf Spritzguss setzte. Es ist erst das dritte Mal in der Firmengeschichte, dass 3D-gedruckte Elemente an Kunden verschickt werden.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+      }
+     ]
+    },
+    {
+     "titel": "Steigende Hardware-Kosten durch 'RAMageddon' im Jahr 2026",
+     "text": "Der Laptop-Markt im Jahr 2026 ist durch eine extreme Preissteigerung bei Arbeitsspeichern geprägt, die als 'RAMageddon' bezeichnet wird. Diese Entwicklung führt dazu, dass Konsumenten für die gleiche Rechenleistung deutlich höhere Preise zahlen müssen als in den Vorjahren. Während der Wettbewerb zwischen Chipherstellern eigentlich hoch ist, machen die gestiegenen Komponentenkosten diese Vorteile für Endkunden zunichte. Dies führt zu einer Spaltung des Marktes in teure High-End-Geräte und leistungsschwache Einstiegsmodelle.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia"
+      }
+     ]
+    },
+    {
+     "titel": "Roblox rollt KI-gestütztes Spiele-Design-Tool in den USA aus",
+     "text": "Die Spieleplattform Roblox hat ihr neues Tool 'Build' in den USA veröffentlicht, mit dem Nutzer Spiele per KI-Prompts auf ihren Mobilgeräten erstellen können. Das Tool steht verifizierten Nutzern ab 9 Jahren zur Verfügung und soll die Barriere für die Spieleentwicklung massiv senken. Durch einfache Texteingaben können komplexe Spielumgebungen generiert werden. Roblox reagiert damit auf den Trend zur Demokratisierung der Softwareentwicklung durch generative Künstliche Intelligenz.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+      }
+     ]
+    }
+   ],
    "fehler": null
   }
  ]
