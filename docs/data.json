@@ -1,110 +1,138 @@
 {
- "erstellt": "2026-12-09T18:44:32.226534+00:00",
+ "erstellt": "2026-12-10T20:41:00.978155+00:00",
  "themen": [
   {
    "name": "Wirtschaft",
    "meldungen": [
     {
-     "titel": "AfD-Regierungsantritt in Sachsen-Anhalt alarmiert Wirtschaftsexperten",
-     "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten warnen Ökonomen vor schwerwiegenden Folgen für den Wirtschaftsstandort Sachsen-Anhalt. Die Partei plant eine Umgestaltung hin zu mehr „inländischen Fachkräften“ und weniger Migration, was im Widerspruch zum hohen Bedarf an ausländischen Arbeitskräften in dem wirtschaftlich gebeutelten und hoch verschuldeten Bundesland steht. Experten befürchten, dass die ideologische Ausrichtung die Gewinnung notwendiger Fachkräfte erschwert und die wirtschaftliche Erholung bremst. Zudem steht die neue Regierung vor der Herausforderung, einen Haushalt für 2027 aufzustellen, während die politische Brandmauer der CDU unter Druck gerät.",
+     "titel": "US-Notenbank erhöht Leitzins trotz Trumps Kritik",
+     "text": "Die US-Notenbank Fed hat den Leitzins zum zweiten Mal in diesem Jahr angehoben, um der hartnäckigen Inflation von 3,7 % entgegenzuwirken. US-Präsident Trump hatte zuvor vehement eine Zinssenkung gefordert und seinen Wunschkandidaten Kevin Warsh für die Erhöhung scharf kritisiert. Die Entscheidung führte zu fallenden Kursen an der Wall Street und beim DAX, während der Dollar an Wert gewann. Anleger befürchten durch die restriktive Geldpolitik eine weitere Abschwächung der wirtschaftlichen Dynamik.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html"
+       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html"
       },
       {
        "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/sachsen-anhalt-afd-ulrich-siegmund-wirtschaft-fachkraeftemangel-li.3593363"
-      }
-     ]
-    },
-    {
-     "titel": "EU rüstet sich mit neuen Instrumenten gegen globalen Protektionismus",
-     "text": "Die EU-Kommission verschärft ihre handelspolitischen Instrumente, um auf den wachsenden Protektionismus aus China und den USA zu reagieren. Ziel ist es, die europäische Industrie vor unfairen Wettbewerbsvorteilen und staatlichen Subventionen ausländischer Mächte zu schützen, wobei Industriekommissar Stéphane Séjourné betont, dass man „weniger naiv“ agieren müsse. Diese Neuausrichtung könnte zu massiven Eingriffen in Lieferketten und Preise führen, um die europäische Souveränität im Welthandel zu verteidigen. Während westliche Produzenten ihre Dominanz verlieren, bereitet sich Europa auf eine Ära der Handelskriege vor, die durch Trumps Politik und Chinas Marktmacht befeuert wird.",
-     "quellen": [
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/eu-protektionismus-china-usa-li.3593211"
-      },
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/eu-kommission-stephane-sejourne-china-trump-handelspolitik-interview-li.3593068"
-      },
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/eu-handelspolitik-china-eu-kommission-merz-macron-li.3593042"
+       "url": "https://www.sueddeutsche.de/wirtschaft/federal-reserve-leitzins-inflation-donald-trump-ki-investitionen-li.3593374"
       },
       {
        "name": "Financial Times Deutschland",
-       "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+      },
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "titel": "Abschaffung der 12-Uhr-Regel für Tankstellen ab 2027",
-     "text": "Ab dem neuen Jahr dürfen Tankstellen in Deutschland ihre Preise wieder zu jeder Tageszeit anheben, da die sogenannte 12-Uhr-Regel abgeschafft wird. Die Koalition begründet diesen Schritt mit einem zu hohen Verwaltungsaufwand für die Länder und einem zu geringen Nutzen für die Autofahrer. Verbraucherschützer und Politiker bewerten die Maßnahme überwiegend positiv, da die bisherige Beschränkung auf eine Preiserhöhung pro Tag am Mittag nicht den gewünschten Effekt einer Preisstabilität erzielte. Für Kunden bedeutet dies eine Rückkehr zu dynamischeren Preisänderungen über den gesamten Tag verteilt.",
+     "titel": "Staatsanwaltschaft fordert 13 Jahre Haft für Ex-Wirecard-Chef",
+     "text": "Im Wirecard-Strafprozess hat die Staatsanwaltschaft eine Freiheitsstrafe von 13 Jahren für den ehemaligen Vorstandsvorsitzenden Markus Braun gefordert. Auch für die beiden Mitangeklagten wurden mehrjährige Haftstrafen beantragt. Der Vorwurf lautet unter anderem auf gewerbsmäßigen Bandenbetrug. Das Verfahren nähert sich damit nach vier Jahren Prozessdauer seinem Ende.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html"
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
       },
       {
        "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/spritpreise-tanken-12-uhr-regel-abgeschafft-li.3593458"
+       "url": "https://www.sueddeutsche.de/wirtschaft/wirecard-markus-braun-prozess-staatsanwaltschaft-urteil-li.3593158"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html"
       }
      ]
     },
     {
-     "titel": "DIW senkt Wachstumsprognose für Deutschland aufgrund hoher Kosten",
-     "text": "Das Deutsche Institut für Wirtschaftsforschung (DIW) hat seine Erwartungen für das deutsche Wirtschaftswachstum in den kommenden Jahren nach unten korrigiert. Als Hauptursachen werden die anhaltend hohen Energiepreise sowie das hohe Zinsniveau angeführt, welche die Investitionstätigkeit und den Konsum dämpfen. Aktuell wird die moderate wirtschaftliche Erholung primär durch staatliche Ausgaben gestützt, während die private Wirtschaft unter den schwierigen Rahmenbedingungen leidet. Die Prognosesenkung unterstreicht die strukturellen Herausforderungen, vor denen der Standort Deutschland bei der Transformation seiner Industriestruktur steht.",
+     "titel": "Mercedes-Beschäftigte akzeptieren längere Arbeitszeiten",
+     "text": "Die Belegschaft von Mercedes-Benz hat im Rahmen eines „Zukunftspakets“ einer Erhöhung der Wochenarbeitszeit von 35 auf 37,5 Stunden zugestimmt. Dieser Lohnverzicht erfolgt ohne finanziellen Ausgleich, um die Wettbewerbsfähigkeit zu sichern und den Erhalt aller deutschen Werke zu garantieren. Im Gegenzug fordert die IG Metall nun auch Sparbeiträge vonseiten des Vorstands. Der Aufsichtsrat hat dem Paket bereits zugestimmt.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Pachtpreisdeckel für Windkraftanlagen zur Strompreissenkung geplant",
-     "text": "Wirtschaftsministerin Reiche plant die Einführung eines Pachtpreisdeckels für Flächen, auf denen Windkraftanlagen errichtet werden. Da die steigenden Pachtkosten direkt auf die Stromkunden umgelegt werden, soll diese Deckelung zur Stabilisierung der Energiekosten beitragen. Das Vorhaben stößt jedoch auf Widerstand, da Kritiker Eingriffe in Eigentumsrechte und negative Anreize für Flächenbesitzer befürchten. Die Maßnahme ist Teil der Bemühungen der Bundesregierung, die Kosten der Energiewende zu kontrollieren und die Akzeptanz für den Ausbau erneuerbarer Energien zu erhöhen.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/energie/pachtpreisdeckel-windkraft-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Stihl-Patriarch Hans Peter Stihl im Alter von 94 Jahren verstorben",
-     "text": "Der langjährige Leiter des Motorsägenherstellers Stihl, Hans Peter Stihl, ist tot. Er transformierte das schwäbische Familienunternehmen zu einem globalen Weltmarktführer und war bekannt für seinen Einsatz für eine gute Mitarbeiterbezahlung bei gleichzeitiger Kritik an Gewerkschaftsforderungen. Stihl prägte über Jahrzehnte die deutsche Industrielandschaft und blieb dem Unternehmen auch nach seinem Rückzug aus dem operativen Geschäft eng verbunden. Sein Tod markiert das Ende einer Ära für eines der bekanntesten deutschen mittelständischen Unternehmen mit Weltruf.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html"
+       "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html"
       },
       {
        "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/hans-peter-stihl-stihl-waiblingen-unternehmen-motorsaegen-li.3593639"
+       "url": "https://www.sueddeutsche.de/wirtschaft/mercedes-benz-ig-metall-arbeitszeit-tarifverhandlungen-autoindustrie-li.3594110"
       }
      ]
     },
     {
-     "titel": "Schwacher Konsum und Geopolitik belasten TUI-Ergebnis",
-     "text": "Der Reisekonzern TUI verzeichnete einen deutlichen Rückgang seines Betriebsgewinns, verursacht durch die hohe Inflation in Urlaubsgebieten und geopolitische Spannungen. Insbesondere die Kaufkraftzurückhaltung der Kunden in wichtigen Märkten hat das Ergebnis verhagelt, obwohl das Unternehmen für die Zukunft optimistisch bleibt. Die Kombination aus steigenden Kosten für Flugbenzin und Unterkünfte sowie die Unsicherheit durch regionale Konflikte erschweren die Planungssicherheit im Tourismussektor. TUI setzt nun auf eine Erholung der Nachfrage und Effizienzsteigerungen, um die Profitabilität wieder zu steigern.",
+     "titel": "Rechtsrahmen für digitalen Euro bis 2029 steht",
+     "text": "EU-Parlament und Mitgliedstaaten haben sich auf den rechtlichen Rahmen für den digitalen Euro geeinigt, der ab 2029 als Ergänzung zum Bargeld eingeführt werden soll. Ziel ist es, die europäische Souveränität im Zahlungsverkehr zu stärken und die Abhängigkeit von US-Anbietern wie Visa oder PayPal zu verringern. Das Projekt befand sich jahrelang in der Vorbereitung. Bargeld soll durch die Einführung der elektronischen Alternative nicht abgeschafft werden.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html"
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/eu-bargeld-scheine-muenzen-paypal-ezb-geldautomaten-zugang-li.3593887"
       }
      ]
     },
     {
-     "titel": "Millionen Vodafone-Kunden können auf Rückzahlungen hoffen",
-     "text": "Nach Preiserhöhungen bei Festnetz-Internet-Verträgen im Jahr 2023 haben mehr als zehn Millionen Bestandskunden von Vodafone die Chance auf finanzielle Rückerstattungen. Hintergrund sind rechtliche Prüfungen der Rechtmäßigkeit dieser einseitigen Preisanpassungen durch den Anbieter. Betroffene Kunden könnten nun Geldbeträge zurückfordern, falls die Erhöhungen ohne ausreichende vertragliche Grundlage erfolgten. Dies stellt für Vodafone ein erhebliches finanzielles Risiko dar und könnte Signalwirkung für die gesamte Telekommunikationsbranche in Bezug auf Preisanpassungsklauseln haben.",
+     "titel": "Nvidia warnt vor Strafen und schlägt Chip-Vermietung vor",
+     "text": "Der Chipkonzern Nvidia befürchtet hohe Strafen im Zusammenhang mit Lieferungen an einen Kunden in Taiwan und möglichen Schmuggelvorwürfen. CEO Jensen Huang schlug vor US-Abgeordneten vor, Chips künftig an ausländische Kunden zu vermieten, um illegale Weiterverkäufe zu verhindern. Aufgrund der Risiken und „mangelnden Urteilsvermögens“ wurde Huangs Vergütung gekürzt. Die Liste der Geschäftsrisiken für Nvidia hat sich laut Quartalsbericht verdreifacht.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/vodafone-sammelklage-100.html"
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
+      },
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
+      },
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1"
+      },
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/bitcoin-cloudflare-verschluesselung-kryptowaehrung-geruechte-gruende-li.3593629"
+      }
+     ]
+    },
+    {
+     "titel": "PWC zahlt Millionen-Bußgeld wegen überhöhter Staatsrechnungen",
+     "text": "Die Wirtschaftsprüfungsgesellschaft PWC muss ein Bußgeld in Millionenhöhe leisten, nachdem Unregelmäßigkeiten bei der Abrechnung von Beratungsmandaten für deutsche Bundesbehörden bekannt wurden. Laut PWC gab es Diskrepanzen zwischen den tatsächlich geleisteten und den abgerechneten Arbeitszeiten. Betroffen sind Mandate für verschiedene Ministerien und Behörden. Das Unternehmen räumte die Fehler ein, was nun finanzielle Konsequenzen nach sich zieht.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/pwc-bussgeld-wirtschaftspruefer-bundesbehoerden-beratungsmandate-li.3594085"
+      }
+     ]
+    },
+    {
+     "titel": "Deutschland führt bei KI-Patenten in der Medizin",
+     "text": "Innerhalb Europas nimmt Deutschland die Spitzenposition bei Patentanmeldungen für Künstliche Intelligenz im medizinischen Bereich ein. Weltweit liegt Europa in diesem Sektor auf dem zweiten Platz hinter den USA. Die Fortschritte in der Medizin werden maßgeblich durch KI-Anwendungen getrieben. Dies unterstreicht die Bedeutung des Standorts für technologische Innovationen im Gesundheitswesen.",
+     "quellen": [
+      {
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/ki-medizin-patente-deutschland-europa-li.3594015"
+      }
+     ]
+    },
+    {
+     "titel": "Trump plant Verlängerung der Zollpause mit China",
+     "text": "US-Präsident Trump hat in Aussicht gestellt, die im Januar auslaufende Frist für die Zollpause im Handelsstreit mit China zu verlängern. Weitere Gespräche mit Präsident Xi sind am Rande des G20-Gipfels geplant. Experten betonen die Notwendigkeit gezielter Zölle, da Chinas Industriepolitik globale Marktverzerrungen verstärke. Eine Einigung könnte die weltweiten Lieferketten vorerst stabilisieren.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html"
+      },
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c"
       }
      ]
     }
@@ -115,82 +143,98 @@
    "name": "Logistik",
    "meldungen": [
     {
-     "titel": "Massiver Rückstau am Hafen von Los Angeles belastet Schienentransport",
-     "text": "Am Hafen von Los Angeles stehen derzeit fast 30 % der Importcontainer neun Tage oder länger, was auf eine erhebliche Überlastung hindeutet. Besonders kritisch ist die Situation bei Fracht, die für den Weitertransport per Schiene vorgesehen ist, wobei auch der benachbarte Hafen Long Beach unter diesem Druck steht. Die langen Standzeiten führen zu Verzögerungen in der gesamten US-Lieferkette und erhöhen die Kosten für Importeure. Ursache ist ein massiver Rückstau im Schienennetz, der den Abfluss der Container aus den Terminals blockiert.",
+     "titel": "Frachtkapazitäten werden knapp – Spotraten steigen",
+     "text": "Nach Thanksgiving ist das Frachtvolumen überraschend um 20 % gestiegen, was zu einem erheblichen Kapazitätsengpass führt. Die Spotraten sind in der Folge um 14 % gestiegen, obwohl die Dieselpreise im gleichen Zeitraum um 13 % sanken. Dies verdeutlicht, dass der Markt aktuell primär durch mangelnde Kapazitäten und nicht durch Treibstoffkosten getrieben wird. Verlader und Broker zeigen sich von der Stärke des diesjährigen Weihnachtsgeschäfts überrascht.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds"
+       "url": "https://www.freightwaves.com/news/shippers-are-screaming-freight-capacity-crunch-is-here"
+      },
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/december-freight-peak-is-here-rates-are-moving-up"
       }
      ]
     },
     {
-     "titel": "Verschärfte US-Vorschriften bedrohen Lkw-Kapazitäten für 2027",
-     "text": "Eine Welle neuer Bundesvorschriften in den USA, darunter strengere Kontrollen der Englischkenntnisse von Fahrern und die Durchsetzung konformer elektronischer Fahrtenbücher (ELD), entzieht dem Markt massiv Kapazitäten. Experten sprechen von einer „Kapazitätsbereinigung“, die insbesondere Regionen mit hohem Anteil an nicht-domizilierten Führerscheininhabern treffen wird. Die Schließung von Lkw-Fahrschulen und die strengere Durchsetzung von Regeln führen dazu, dass weniger Lkw für den Güterfernverkehr zur Verfügung stehen. Dies könnte bis 2027 zu einer signifikanten Verknappung des Angebots und steigenden Frachtraten führen.",
+     "titel": "Dieselpreise sinken deutlich bei bleibenden Risiken",
+     "text": "Die Dieselpreise sind innerhalb von fünf Wochen um etwa einen US-Dollar gefallen, wobei Preise unter fünf Dollar pro Gallone zunehmend verbreitet sind. Trotz dieses Rückgangs warnen Experten vor einer schnellen Trendumkehr durch geopolitische Risiken in der Straße von Hormus oder eine steigende Nachfrage aus China. Für Transportunternehmen bedeutet die aktuelle Lage eine kurzfristige Entlastung der Betriebskosten. Die Marktvolatilität bleibt jedoch aufgrund der globalen Unsicherheiten hoch.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/the-capacity-purge"
+       "url": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back"
       }
      ]
     },
     {
-     "titel": "Amazon Shipping kündigt Ratenerhöhungen für Anfang 2027 an",
-     "text": "Der Paketdienst Amazon Shipping wird zum 5. Januar 2027 seine Tarife und Zuschläge anheben. Diese Preisanpassungen folgen einem ähnlichen Muster wie die bereits geplanten Erhöhungen der Konkurrenten FedEx und UPS. Logistikexperten sehen darin eine Reaktion auf steigende Betriebskosten und den Bedarf an Investitionen in die Infrastruktur. Für Versender bedeutet dies höhere Logistikkosten zu Beginn des neuen Jahres, was die Margen im E-Commerce weiter unter Druck setzen könnte.",
+     "titel": "US-Schienengüterverkehr erreicht Rekordniveau",
+     "text": "Der US-Schienenverkehr verzeichnete den erfolgreichsten November seiner Geschichte, getrieben durch massive Zuwächse bei intermodalen Volumen und Industriegütern wie Stahl. Die Association of American Railroads (AAR) meldet historische Höchstwerte, was als Indikator für eine robuste makroökonomische Entwicklung gewertet wird. Besonders die starke Performance im intermodalen Sektor stützt die Logistikketten während der Hochsaison. Dies deutet auf eine Verlagerung von der Straße auf die Schiene bei Langstreckentransporten hin.",
+     "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/u-s-rail-traffic-surges-the-best-november-ever"
+      }
+     ]
+    },
+    {
+     "titel": "Amazon testet Lieferroboter für die letzte Meile",
+     "text": "In Texas erprobt Amazon derzeit autonome Roboter, die Zusteller bei der Paketauslieferung unterstützen sollen. Die Technologie befindet sich noch in einer frühen Entwicklungsphase, soll aber langfristig die Sicherheit der Mitarbeiter erhöhen und die Effizienz auf der letzten Meile steigern. Parallel dazu entwickeln Startups wie Minimal bereits schwerere autonome Lieferfahrzeuge mit bis zu 200 kg Nutzlast für den Einsatz ab 2028. Amazon investiert damit weiter massiv in die Automatisierung seiner Logistikkette.",
      "quellen": [
       {
        "name": "Supply Chain Dive",
-       "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/"
+       "url": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/"
+      },
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle"
+      },
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas"
       }
      ]
     },
     {
-     "titel": "FedEx modernisiert Frachterflotte mit 16 Boeing 777F",
-     "text": "Im Zuge der Ausmusterung seiner MD-11-Flotte erwirbt FedEx 16 neue Flugzeuge vom Typ Boeing 777F, um seine Kapazitäten für Expresslieferungen zu sichern. Die Auslieferung der neuen Maschinen soll bis zum Jahr 2029 abgeschlossen sein. Ziel dieser Flottenmodernisierung ist eine höhere Treibstoffeffizienz und Zuverlässigkeit im globalen Luftfrachtnetzwerk. Die Boeing 777F bietet eine größere Reichweite und Nutzlast, was FedEx hilft, auf die steigende Nachfrage nach schnellen internationalen Transporten zu reagieren.",
+     "titel": "FMCSA plant strengere Transparenzregeln für Frachtbörsen",
+     "text": "Ein neuer Regelungsvorschlag der US-Behörde FMCSA könnte digitale Frachtbörsen (Load Boards) rechtlich als Broker einstufen. Dies würde neue Pflichten zur Dokumentation von Fahrzeugdaten, Trailern und Fahrgestellnummern (VIN) für jede Ladung nach sich ziehen. Zudem sieht der Entwurf eine fünftägige Frist zur Vorlage von Aufzeichnungen vor und verbietet den Verzicht auf Transparenzrechte. Die Branche befürchtet durch diese Chain-of-Custody-Anforderungen einen erheblichen administrativen Mehraufwand.",
+     "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/are-load-boards-now-brokers-fmcsa-rule-shock"
+      }
+     ]
+    },
+    {
+     "titel": "Massiver Rückgang der aktiven Lkw-Kapazitäten",
+     "text": "Daten der FMCSA zeigen einen Rückgang von 106.500 aktiven Zugmaschinen im Markt, was primär auf das Ausscheiden kleinerer Flotten zurückzuführen ist. Dieser Kapazitätsabbau ist nicht auf mangelnde Nachfrage, sondern auf wirtschaftlichen Druck und steigende Betriebskosten für Kleinunternehmer zurückzuführen. Die sinkende Anzahl an verfügbaren Fahrzeugen trägt zur aktuellen Verknappung bei und treibt die Akzeptanzraten für Kontraktfracht nach oben. Marktbeobachter nutzen SONAR-Daten, um die Diskrepanz zwischen registrierter und tatsächlich aktiver Kapazität zu analysieren.",
+     "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/106500-trucks-gone-what-fmcsa-data-misses"
+      }
+     ]
+    },
+    {
+     "titel": "KI-gestützte Rechnungsprüfung bei J.B. Hunt",
+     "text": "Der Logistikriese J.B. Hunt hat gemeinsam mit Groundtruth eine KI-Plattform eingeführt, die Frachtrechnungen automatisiert gegen Verträge und Sendungsdaten prüft. Ziel ist es, Unterfakturierung und Umsatzverluste (Revenue Leakage) zu vermeiden, die in der komplexen Logistikabrechnung häufig vorkommen. Die Technologie adressiert die Herausforderungen manueller Abrechnungsprozesse und soll die Genauigkeit der Finanzströme erhöhen. Dies ist ein weiterer Schritt zur Digitalisierung administrativer Back-Office-Prozesse in der Logistik.",
+     "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/j-b-hunts-new-ai-fixes-freight-invoicing"
+      }
+     ]
+    },
+    {
+     "titel": "Sorge um neue US-Importregeln zum Jahreswechsel",
+     "text": "Logistikverbände drängen die US-Zollbehörde CBP, die für den 5. Januar geplante Einführung neuer Beschränkungen für ausländische Importeure zu verschieben. Die Branche befürchtet Störungen in den Lieferketten, da die Vorbereitungszeit für die komplexen Regeländerungen als zu kurz erachtet wird. Die neuen Vorschriften zielen auf eine strengere Kontrolle von Importen ab, könnten aber kurzfristig zu Verzögerungen an den Grenzen führen. Unternehmen müssen ihre Sourcing-Strategien und Zollprozesse entsprechend anpassen.",
      "quellen": [
       {
        "name": "Supply Chain Dive",
-       "url": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/"
-      }
-     ]
-    },
-    {
-     "titel": "FMCSA plant neue Transparenzregeln gegen Frachtbetrug und Diebstahl",
-     "text": "Die US-Behörde FMCSA hat einen Vorschlag für neue Regeln zur Erhöhung der Transparenz bei Frachtmakler-Transaktionen veröffentlicht. Diese Maßnahme zielt darauf ab, die steigende Zahl von Frachtdiebstählen und Betrugsfällen in der Logistikbranche einzudämmen. Durch detailliertere Offenlegungspflichten sollen Verlader und Frachtführer besser geschützt werden. Die Branche reagiert gespalten, da einerseits der Schutz vor Kriminalität begrüßt wird, andererseits aber ein erhöhter administrativer Aufwand für Makler befürchtet wird.",
-     "quellen": [
-      {
-       "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/fmcsa-proposes-new-broker-transparency-rules-focused-on-cargo-theft-and-fraud"
-      }
-     ]
-    },
-    {
-     "titel": "KI-Einsatz in der Transportplanung zur Sicherung von Erfahrungswissen",
-     "text": "Transportunternehmen wie Market Express setzen verstärkt auf KI-Software, um das implizite Wissen („Tribal Knowledge“) ihrer Disponenten zu digitalisieren. Die Software Optym Truckload speichert beispielsweise Fahrerpräferenzen und Routenwissen, das bisher nur in den Köpfen einzelner Mitarbeiter vorhanden war. Dies ermöglicht es Kollegen, Aufgaben nahtlos zu übernehmen und die Effizienz der Flottensteuerung zu steigern. Die Technologie reduziert die Abhängigkeit von einzelnen Personen und verbessert die Konsistenz in der operativen Planung.",
-     "quellen": [
-      {
-       "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/market-express-fraley-schilling-ai-load-planning"
-      }
-     ]
-    },
-    {
-     "titel": "Förderprogramm für emissionsfreie Lkw in San Pedro Bay gestartet",
-     "text": "Die Häfen von Los Angeles und Long Beach haben ein neues Gutscheinprogramm aufgelegt, um die Anschaffungskosten für batterieelektrische und wasserstoffbetriebene Brennstoffzellen-Lkw zu senken. Dieses Programm ersetzt ein früheres Framework und soll den Übergang zu einer emissionsfreien Hafenlogistik beschleunigen. Durch die finanziellen Anreize wird es für Transportunternehmen attraktiver, ihre Flotten zu modernisieren. Dies ist Teil einer umfassenden Strategie zur Reduzierung der Umweltbelastung in den stark frequentierten Hafengebieten.",
-     "quellen": [
+       "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/"
+      },
       {
        "name": "Supply Chain Dive",
-       "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/"
-      }
-     ]
-    },
-    {
-     "titel": "Umweltprüfung für Fusion von Union Pacific und Norfolk Southern beginnt",
-     "text": "Das Surface Transportation Board (STB) hat das offizielle Umweltprüfungsverfahren für die geplante Fusion der Eisenbahngesellschaften Union Pacific und Norfolk Southern eingeleitet. Für Januar sind 14 öffentliche Versammlungen angesetzt, um die Auswirkungen des Zusammenschlusses auf Umwelt und Infrastruktur zu bewerten. Eine Fusion dieser Größenordnung würde das nordamerikanische Schienennetz massiv verändern und den Wettbewerb beeinflussen. Die Ergebnisse der Prüfung sind entscheidend für die endgültige Genehmigung des Vorhabens durch die Regulierungsbehörden.",
-     "quellen": [
-      {
-       "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger"
+       "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/"
       }
      ]
     }
@@ -201,78 +245,50 @@
    "name": "Politik",
    "meldungen": [
     {
-     "titel": "Historischer Einschnitt: AfD stellt erstmals Ministerpräsidenten in Sachsen-Anhalt",
-     "text": "Ulrich Siegmund wurde zum Ministerpräsidenten von Sachsen-Anhalt gewählt, was Experten als „tiefen zeitgeschichtlichen Einschnitt“ werten. Da die AfD allein keine Mehrheit hat, wird über Stimmen aus anderen Fraktionen wie der CDU oder dem BSW spekuliert, die dies jedoch bestreiten. Die Wahl löste Tumulte im Bundestag aus, wo Bundeskanzler Merz Vorwürfe einer Mitschuld der CDU als „infam“ zurückwies. International wird die Wahl als Warnsignal für die Stabilität der Demokratie in Deutschland wahrgenommen, während die EU an die Abhängigkeit des Landes von europäischen Fördermitteln erinnert.",
+     "titel": "AfD-Regierung in Sachsen-Anhalt tritt Amt an",
+     "text": "Mit Ulrich Siegmund stellt die AfD in Sachsen-Anhalt erstmals einen Ministerpräsidenten und nahm damit auch erstmals an der Ministerpräsidentenkonferenz teil. Die neue Regierung hat umgehend eine Haushaltssperre für alle nicht rechtlich zwingenden Ausgaben verhängt und plant die Kündigung der Medienstaatsverträge. Experten warnen vor einer Gefährdung des Verfassungsschutzes und einem Umbau der Landesverwaltung, während die Opposition und Verbände wie der DJV die Schritte scharf kritisieren. CDU-Politiker Mohring wird trotz Ausschlussdrohung seiner Partei Staatssekretär unter Siegmund.",
      "quellen": [
       {
        "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
+       "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html"
       },
       {
        "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/afd-weidel-wahl-siegmund-100.html"
+       "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html"
       },
       {
        "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html"
+       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-verfassungsschutz-102.html"
       },
       {
        "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html"
+       "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html"
       },
       {
-       "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html"
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-beamte-100.html"
       },
       {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/merz-cdu-siegmund-sachsen-anhalt-li.3593718"
-      },
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/projekte/artikel/politik/ulrich-siegmund-afd-cdu-magdeburg-ministerpraesident-sachsen-anhalt-e421751/"
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-wahl-siegmund-sachsen-anhalt-regierungsbefragung-bundestag-kanzler-merz-li.3587609"
+       "url": "https://www.sueddeutsche.de/politik/merz-siegmund-ministerpraesidentenkonferenz-afd-kanzleramt-li.3594208"
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/friedrich-merz-ulrich-siegmund-afd-cdu-spd-bundesregierung-li.3593388"
+       "url": "https://www.sueddeutsche.de/politik/sz-podcast-deutsch-amerikanische-freundschaft-man-erkennt-nicht-immer-sofort-wenn-etwas-grosses-geschieht-li.3592055"
       }
      ]
     },
     {
-     "titel": "Bundestag entscheidet über Einführung der Widerspruchslösung bei Organspenden",
-     "text": "Das deutsche Parlament stimmt heute über eine Neuregelung der Organspende ab, wobei die Einführung einer Widerspruchslösung im Zentrum steht. Nach diesem Modell gilt jeder Bürger automatisch als Spender, sofern er nicht ausdrücklich widersprochen hat. Befürworter erhoffen sich dadurch eine signifikante Steigerung der Spenderzahlen, während Kritiker ethische Bedenken äußern und den Schutz des Selbstbestimmungsrechts gefährdet sehen. Derzeit gilt in Deutschland die Entscheidungslösung, bei der eine aktive Zustimmung vorliegen muss.",
-     "quellen": [
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
-      },
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-organspende-widerspruchsloesung-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "NATO schätzt russische Verluste auf 700.000 Soldaten",
-     "text": "NATO-Generalsekretär Rutte geht davon aus, dass seit Beginn des Krieges gegen die Ukraine etwa 700.000 russische Soldaten gefallen sind. Da weder Russland noch die Ukraine offizielle Zahlen zu ihren Verlusten veröffentlichen, handelt es sich um eine Schätzung basierend auf Geheimdienstinformationen. Trotz dieser massiven personellen Verluste sieht Rutte derzeit keine Anzeichen für eine Bereitschaft Russlands zu baldigen Friedensverhandlungen. Die hohe Zahl der Opfer unterstreicht die Intensität und Brutalität des anhaltenden Abnutzungskrieges.",
+     "titel": "Machtwechsel in Israel: Eisenkot löst Netanjahu ab",
+     "text": "Der ehemalige Militärchef Gadi Eisenkot hat Benjamin Netanjahu als israelischen Premierminister abgelöst, nachdem er eine neue Koalition bilden konnte. Eisenkot kündigte einen Kurswechsel an, der eine Untersuchung des Behördenversagens am 7. Oktober sowie die Umsetzung des Gaza-Friedensplans von US-Präsident Trump umfasst. Parallel dazu hat das Parlament wesentliche Teile der umstrittenen Justizreform von 2021 gekippt. Die neue Regierung steht vor der Herausforderung, in einer schwierigen Sicherheitslage Kompromisse zu finden.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Israel: Neue Koalition mit Ultraorthodoxen und Rücknahme der Justizreform",
-     "text": "Oppositionsführer Eisenkot hat eine Einigung mit ultraorthodoxen Parteien erzielt, um eine neue Regierung in Israel zu bilden, über die das Parlament am Donnerstag abstimmen soll. Parallel dazu hat das neu zusammengesetzte Parlament wesentliche Teile der umstrittenen Justizreform von Premier Netanjahu gekippt, die vor drei Jahren massive Proteste ausgelöst hatte. Die politische Lage bleibt jedoch instabil, da Eisenkots Mehrheit als äußerst dünn gilt und es auch innerhalb seines Lagers Vorbehalte gegen das Bündnis gibt. Die Rücknahme der Reformteile wird als Sieg für die Unabhängigkeit der Justiz gewertet.",
-     "quellen": [
-      {
-       "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
+       "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
       },
       {
        "name": "Tagesschau Ausland",
@@ -280,47 +296,83 @@
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/regierungsbildung-in-israel-eisenkot-einigung-mit-ultraorthodoxen-steht-li.3593635"
+       "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-premierminister-regierung-li.3594457"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-israel-eisenkot-koalition-abstimmung-li.3591188"
       }
      ]
     },
     {
-     "titel": "Großbritannien plant Social-Media-Verbot für unter 16-Jährige",
-     "text": "Die britische Regierung beabsichtigt, ab Mai 2027 ein Gesetz einzuführen, das Kindern und Jugendlichen unter 16 Jahren die Nutzung sozialer Medien untersagt. Ziel der Maßnahme ist der Schutz der psychischen Gesundheit und die Reduzierung von Online-Gefahren für Minderjährige. Es soll zwar Ausnahmen geben, doch die Plattformbetreiber werden voraussichtlich strengere Altersverifikationssysteme implementieren müssen. Das Vorhaben wird international aufmerksam verfolgt und könnte als Vorbild für ähnliche Regulierungen in anderen Ländern dienen.",
+     "titel": "EU beschließt Vorrang für Militärtransporte",
+     "text": "Die EU-Mitgliedstaaten haben sich auf ein Notfallsystem geeinigt, das Militärtransporten im Krisenfall Vorrang auf der Schiene einräumt. In solchen Situationen müssen Personenzüge warten, um Panzern und anderem militärischem Gerät den Vortritt zu lassen. Deutschland kommt aufgrund seiner geografischen Lage eine Schlüsselrolle bei der Umsetzung dieser Logistikstrategie zu. Die Maßnahme ist Teil einer verstärkten Ausrichtung der europäischen Infrastruktur auf Verteidigungsbedarfe.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html"
+       "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html"
       }
      ]
     },
     {
-     "titel": "Bundeswehr plant massive Expansion mit 150 neuen Dienststellen",
-     "text": "Im Rahmen einer umfassenden Modernisierung und Stärkung der Verteidigungsfähigkeit soll die Bundeswehr um 150 neue Verbände und Dienststellen erweitert werden. Diese Maßnahme ist eine Reaktion auf die veränderte Sicherheitslage in Europa und den Bedarf an einer robusteren militärischen Infrastruktur. Die neuen Einheiten sollen über das gesamte Bundesgebiet verteilt werden, um die Einsatzbereitschaft und logistische Flexibilität zu erhöhen. Die Umsetzung dieses Plans erfordert erhebliche finanzielle Mittel und eine erfolgreiche Rekrutierung von zusätzlichem Personal.",
-     "quellen": [
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/verteidigungspolitik-bundeswehr-soll-150-neue-verbaende-und-dienststellen-bekommen-li.3593616"
-      }
-     ]
-    },
-    {
-     "titel": "WHO warnt vor starker Ausbreitung von Malaria im globalen Süden",
-     "text": "Die Weltgesundheitsorganisation (WHO) meldet einen besorgniserregenden Anstieg der Malaria-Fälle, wobei Äthiopien und Nigeria besonders schwer betroffen sind. Trotz medizinischer Fortschritte bleibt die Krankheit eine der Haupttodesursachen in vielen Entwicklungsländern, was durch einen Mangel an Medikamenten und Präventionsmaßnahmen verschärft wird. Der Klimawandel trägt zusätzlich zur Ausbreitung der Überträger-Mücken in neue Gebiete bei. Die WHO fordert eine verstärkte internationale Zusammenarbeit und finanzielle Mittel, um die Impfprogramme und die Verteilung von Schutznetzen auszuweiten.",
+     "titel": "Putin gibt sich bei Jahrespressekonferenz siegessicher",
+     "text": "In seiner jährlichen Pressekonferenz bezeichnete Russlands Präsident Putin die Einnahme des Donbass als „unausweichlich“ und schwor das Volk auf eine Fortsetzung des Krieges ein. Trotz strenger Kontrolle stellten Bürger vermehrt Fragen nach einem Ende der „speziellen Militäroperation“. Putin nannte Bedingungen für ein Ende der Kämpfe und kritisierte Europa scharf. Gleichzeitig warnt die Ukraine vor einer massiven russischen Aufrüstung in Kaliningrad an der Grenze zu Polen und Litauen.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/europa/who-weltmalariareport-100.html"
+       "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-kaliningrad-russland-li.3585810"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/russland-krieg-ukraine-putin-jahrespressekonferenz-buergerfragen-europa-li.3594008"
       }
      ]
     },
     {
-     "titel": "Statistisches Bundesamt: Hunderttausende Menschen in Deutschland ohne Wohnung",
-     "text": "Neue Daten des Statistischen Bundesamtes belegen, dass in Deutschland Hunderttausende Menschen ohne eigene Wohnung leben. Diese Zahl umfasst sowohl Personen in Notunterkünften als auch verdeckte Obdachlosigkeit, bei der Betroffene vorübergehend bei Bekannten unterkommen. Die angespannte Lage auf dem Wohnungsmarkt und steigende Mieten werden als Hauptgründe für diese Entwicklung angeführt. Sozialverbände fordern angesichts dieser Zahlen verstärkte staatliche Investitionen in den sozialen Wohnungsbau und bessere Unterstützungssysteme für gefährdete Haushalte.",
+     "titel": "Bundestag beschließt Widerspruchslösung bei Organspenden",
+     "text": "In Deutschland gilt künftig die Widerspruchslösung: Jeder Bürger wird automatisch zum potenziellen Organspender, sofern er zu Lebzeiten nicht ausdrücklich widerspricht. Während Ärzteverbände die Entscheidung als wegweisend für die Rettung von Leben begrüßen, kommt von Patientenschützern Kritik an der automatischen Einbeziehung. Die Neuregelung soll den chronischen Mangel an Spenderorganen in Deutschland beheben. Bisher war eine aktive Zustimmung notwendig.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Reform des Baugesetzbuchs für schnelleres Wohnen",
+     "text": "Der Bundestag hat eine umfassende Reform des Baugesetzbuchs verabschiedet, um Planungsverfahren zu beschleunigen und den Wohnungsbau zu vereinfachen. Die Neuregelung ermöglicht es unter anderem, Schrottimmobilien leichter zu enteignen und Naturschutzbelange in bestimmten Fällen zurückzustellen. Während die schwarz-rote Koalition von einem Durchbruch spricht, kritisieren Umweltschützer und die Opposition die Aufweichung von Standards. Ziel ist es, den akuten Wohnungsmangel in Ballungsräumen schneller zu bekämpfen.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html"
+      },
+      {
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Geldstrafe für Ex-Minister Scheuer wegen Maut-Aussage gefordert",
+     "text": "Die Staatsanwaltschaft fordert eine Geldstrafe von 54.000 Euro gegen den ehemaligen Verkehrsminister Andreas Scheuer. Ihm wird vorgeworfen, vor dem Untersuchungsausschuss zur gescheiterten Pkw-Maut eine Falschaussage getätigt zu haben. Die Ermittler sind überzeugt, dass Scheuer über den Zeitpunkt von Warnungen seitens der Betreiberfirmen gelogen hat. Das Verfahren ist eine weitere Folge des politisch und finanziell kostspieligen Maut-Projekts.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Von der Leyen kündigt Rückzug für 2029 an",
+     "text": "EU-Kommissionspräsidentin Ursula von der Leyen hat bekannt gegeben, dass sie nach Ablauf ihrer aktuellen Amtszeit im Jahr 2029 nicht für eine dritte Periode kandidieren wird. Nach dann zehn Jahren an der Spitze der EU-Behörde wolle sie das Amt abgeben. Diese Ankündigung schafft frühzeitig Klarheit über die künftige personelle Aufstellung der EU-Führung. Von der Leyen ist die erste Frau in dieser Position.",
      "quellen": [
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/statistisches-bundesamt-hunderttausende-ohne-eigene-wohnung-li.3593618"
+       "url": "https://www.sueddeutsche.de/politik/ursula-von-der-leyen-eu-kommission-bruessel-ende-amtszeit-li.3594453"
       }
      ]
     }
@@ -331,90 +383,90 @@
    "name": "KI und Technik",
    "meldungen": [
     {
-     "titel": "Dringender Handlungsbedarf bei Umstellung auf quantenresistente Kryptografie",
-     "text": "Die BaFin und die NSA warnen Finanzunternehmen und Behörden vor der Bedrohung durch künftige Quantencomputer, die aktuelle Verschlüsselungsverfahren brechen könnten. Finanzinstitute werden aufgefordert, bis Mitte 2027 Migrationsfahrpläne für quantenresistente Kryptografie vorzulegen. Die NSA drängt auf eine sofortige Beschleunigung des Übergangs, da die Sicherheit des Internets auf mathematischen Problemen basiert, die für herkömmliche Rechner unlösbar, für Quantenrechner jedoch trivial sind. Unternehmen müssen nun ihre gesamte IT-Infrastruktur, von Webservern bis SSH-Verbindungen, auf neue Sicherheitsstandards umstellen.",
-     "quellen": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-      },
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      },
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-      }
-     ]
-    },
-    {
-     "titel": "Europa als Drehscheibe für illegalen Schmuggel chinesischer KI-Chips",
-     "text": "Einem Bericht der Financial Times zufolge hat sich Europa, und insbesondere Deutschland, zu einem zentralen Knotenpunkt für den Schwarzmarkt mit sanktionierten KI-Chips aus China entwickelt. Insider berichten von komplexen Netzwerken, die Exportbeschränkungen umgehen, um leistungsstarke Hardware für Cloud-Computing und KI-Entwicklung zu beschaffen. Diese Entwicklung untergräbt die westlichen Bemühungen, den technologischen Vorsprung bei kritischen KI-Komponenten zu sichern. Die Behörden stehen vor der Herausforderung, die Überwachung von Lieferketten drastisch zu verschärfen, um diesen illegalen Handel einzudämmen.",
+     "titel": "Münchner Firma plant 25-Milliarden-Euro KI-Fabrik",
+     "text": "Das Unternehmen Brinell Compute plant den Bau eines massiven Rechenzentrums in Bulgarien mit einer Leistung von einem Gigawatt. Das Projektvolumen wird auf 25 Milliarden Euro geschätzt und soll eine zentrale Infrastruktur für KI-Anwendungen in Europa schaffen. Hinter dem Vorhaben steht ein Newcomer aus München, der den Balkan als strategischen Standort für die Telekommunikation und Datenverarbeitung nutzen will. Es wäre eines der größten Technologieprojekte in der Region.",
      "quellen": [
       {
        "name": "Golem",
-       "url": "https://www.golem.de/news/wirtschaft-europa-wird-zur-drehscheibe-fuer-chinesischen-ki-chip-schmuggel-2612-216194.html"
+       "url": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html"
       }
      ]
     },
     {
-     "titel": "Google rollt Gemini-KI-Agenten für die Arbeitswelt weltweit aus",
-     "text": "Google führt seinen KI-Agenten Gemini global in Workspace-Produkte ein, um Aufgaben wie die Automatisierung von Workflows in Slack oder Google-Diensten zu übernehmen. Nutzer können zudem spezialisierte „Minis“ erstellen, die auf individuelle Team-Anforderungen zugeschnitten sind. Da der Agent in der Cloud läuft, kann er komplexe Aufgaben über verschiedene Anwendungen hinweg koordinieren. Dies markiert einen wichtigen Schritt hin zu „agentischer KI“, die nicht nur Fragen beantwortet, sondern aktiv Prozesse im Unternehmen steuert und ausführt.",
-     "quellen": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-      }
-     ]
-    },
-    {
-     "titel": "Samsung investiert 14,5 Milliarden Dollar in Kühlungsspezialisten Modexus",
-     "text": "Samsung plant die Übernahme des Unternehmens Modexus für 14,5 Milliarden US-Dollar, um seine Position im Markt für Rechenzentrumsinfrastruktur zu stärken. Modexus ist auf fortschrittliche Kühlungstechnologien spezialisiert, die für den Betrieb leistungsstarker KI-Server unerlässlich sind. Durch diesen Zukauf will Samsung stärker von der steigenden Nachfrage nach Hardware für Künstliche Intelligenz profitieren, da die thermische Kontrolle eine der größten Hürden beim Bau moderner Datenzentren darstellt. Es handelt sich um eine der teuersten Akquisitionen in der Geschichte des Konzerns.",
+     "titel": "EU verschärft Regeln für Online-Handel und KI",
+     "text": "Der geplante European Product Act soll den Online-Handel strenger regulieren und umfasst erstmals auch Software und Künstliche Intelligenz. Vorgesehen sind digitale Produktpässe sowie verstärkte Prüfpflichten für Online-Marktplätze, um die Sicherheit und Transparenz zu erhöhen. Auch Regeln für das Refurbishing von Geräten werden angepasst. Zwischen den EU-Institutionen gibt es jedoch noch Streit über das Ausmaß der neuen Pflichten für Plattformbetreiber.",
      "quellen": [
       {
        "name": "heise online",
-       "url": "https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+       "url": "https://www.heise.de/news/Produktpass-und-Plattform-Checks-EU-will-Online-Handel-schaerfer-pruefen-11556708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ]
     },
     {
-     "titel": "EU-Gericht bestätigt Datenschutz-Stopp für personalisierte Werbung bei Meta",
-     "text": "Das Europäische Gericht hat die strengen Datenschutzauflagen gegen den Meta-Konzern bestätigt, wonach Facebook und Instagram personalisierte Anzeigen nicht ohne ausdrückliche Einwilligung der Nutzer schalten dürfen. Damit scheiterte Meta mit dem Versuch, die DSGVO-Vorgaben durch alternative Rechtsgrundlagen zu umgehen. Für den Konzern bedeutet dies eine erhebliche Einschränkung seines bisherigen Geschäftsmodells in der EU, da die Werbeeinnahmen stark von der Datenauswertung abhängen. Nutzer erhalten dadurch mehr Kontrolle darüber, wie ihre persönlichen Informationen für Marketingzwecke verwendet werden.",
+     "titel": "Google integriert neue Gemini-Transkriptionsmodelle",
+     "text": "Google hat zwei neue KI-Modelle für die Audiotranskription vorgestellt, die direkt in die Gemini-App integriert werden. Die Modelle „Transcribe Live 1“ und „Transcribe 1“ sollen eine deutlich höhere Genauigkeit bieten und unterstützen bis zu 1.000 benutzerdefinierte Fachbegriffe. Damit zielt Google auf eine verbesserte Verarbeitung komplexer Audioinhalte in Echtzeit ab. Die Funktionen stehen Nutzern innerhalb der bestehenden App-Infrastruktur zur Verfügung.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      }
+     ]
+    },
+    {
+     "titel": "Erweiterte Befugnisse für Hackbacks ab 2027",
+     "text": "Ab dem Jahr 2027 sollen der Bundesnachrichtendienst (BND) und der Verfassungsschutz weitreichende Befugnisse für aktive Eingriffe in IT-Systeme erhalten. Diese sogenannten „Hackbacks“ erlauben es den Behörden, nicht nur zu beobachten, sondern aktiv gegen Cyberbedrohungen vorzugehen. Kritiker äußern verfassungsrechtliche Bedenken gegen die Reform, da sie die Grenze zwischen Verteidigung und Angriff verwische. Die Aufrüstung ist Teil einer neuen Sicherheitsstrategie des Bundes.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/hintergrund/Hackbacks-KI-Analysen-Co-Wie-BND-und-Verfassungsschutz-aufgeruestet-werden-11545979.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+      }
+     ]
+    },
+    {
+     "titel": "SSD-Preise sinken drastisch durch hohen Verkaufsdruck",
+     "text": "Die Preise für SSD-Speichermedien mit Kapazitäten bis zu 1 Terabyte sind zuletzt um bis zu 25 % gefallen. Grund hierfür ist ein massiver Verkaufsdruck bei den Händlern, die Lagerbestände bestimmter Modelle schnell abbauen wollen. Im Gegensatz dazu hat Fairphone die Preise für seine neue Smartphone-Serie um 100 Euro erhöht und begründet dies mit gestiegenen Kosten für Speicherbausteine. Dies deutet auf eine ambivalente Marktsituation bei verschiedenen Speichertypen hin.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Erste-SSDs-werden-guenstiger-11556670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Speicherkrise-Fairphone-erhoeht-Preise-fuer-Fairphone-6-und-6-um-100-Euro-11556484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "titel": "Illegaler Datenzugriff bei DHL gemeldet",
+     "text": "Das Logistikunternehmen DHL wurde Opfer eines illegalen Zugriffs auf interne Datensysteme. Unbefugte konnten Informationen einsehen, wobei das Unternehmen den Zugriff nach eigenen Angaben inzwischen gestoppt hat. Die Paketzustellung und andere Dienstleistungen waren von dem Vorfall nicht betroffen und liefen normal weiter. Es ist bereits der zweite gemeldete Vorfall dieser Art in kurzer Zeit, nachdem auch beim Portal NIUS Kundendaten abgeflossen sind.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/DHL-meldet-illegalen-Zugriff-auf-interne-Systeme-11556848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "titel": "Regierung plant Erleichterungen für Robotaxi-Betrieb",
+     "text": "Die Bundesregierung bereitet neue Regelungen vor, um den Regelbetrieb von überwachten Robotaxis in Deutschland zu erleichtern. Anbieter wie Waymo stehen bereit, ihre Dienste auf den öffentlichen Straßenverkehr auszuweiten. Ziel ist es, den Einstieg in das autonome Fahren durch klare rechtliche Rahmenbedingungen zu fördern. Die Fahrzeuge sollen dabei weiterhin unter menschlicher Fernüberwachung stehen, um die Sicherheit im Stadtverkehr zu gewährleisten.",
      "quellen": [
       {
        "name": "Golem",
-       "url": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html"
+       "url": "https://www.golem.de/news/neue-regelung-geplant-ueberwachte-robotaxis-als-einstieg-ins-autonome-fahren-2612-216248.html"
       }
      ]
     },
     {
-     "titel": "EPRIS: Neues EU-System für polizeiliche Aktenabfragen gestartet",
-     "text": "Seit dem 9. Dezember 2026 ist das System EPRIS (European Police Record Index System) in Betrieb, das Polizeibehörden die EU-weite Abfrage von Aktenhinweisen ermöglicht. Beamte können damit prüfen, ob in einem anderen Mitgliedstaat Informationen zu einer Person vorliegen, ohne jedoch direkt auf die Inhalte der Akten zugreifen zu können. Dies soll die grenzüberschreitende Kriminalitätsbekämpfung beschleunigen und die Zusammenarbeit der Sicherheitsbehörden verbessern. Bei einem Treffer muss der Aktenzugriff weiterhin über den klassischen Rechtshilfeweg angefordert werden.",
+     "titel": "Fraunhofer-Studie: Klimaneutralität ohne neue Technik möglich",
+     "text": "Laut einer Untersuchung des Fraunhofer ISI kann die EU ihre Klimaziele allein mit bereits erprobten Technologien erreichen. Der Einsatz von „Wundertechniken“, neuen Kernreaktoren oder speziellen KI-Lösungen sei für die Klimaneutralität nicht zwingend erforderlich. Die Studie betont, dass die konsequente Anwendung bestehender Lösungen für die Energiewende ausreicht. Dies widerspricht Forderungen nach massiven Investitionen in noch nicht marktreife Technologien.",
      "quellen": [
       {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/EPRIS-Polizei-kann-Aktenhinweise-EU-weit-abfragen-11554988.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ]
-    },
-    {
-     "titel": "FCC startet Innovationsserie für den kommenden 6G-Mobilfunkstandard",
-     "text": "Die US-Fernmeldebehörde FCC hat die „6G Now Innovation Series“ ins Leben gerufen, um die Entwicklung des nächsten Mobilfunkstandards voranzutreiben. Mobilfunkanbieter, Chiphersteller und Forscher sind aufgerufen, ihre Anforderungen und Visionen für 6G einzubringen, das deutlich höhere Geschwindigkeiten und geringere Latenzen als 5G verspricht. Obwohl 5G noch nicht flächendeckend ausgereift ist, beginnt damit bereits der globale Wettbewerb um die technologische Führung bei der nächsten Generation der Konnektivität. Experten erwarten erste kommerzielle Anwendungen von 6G gegen Ende des Jahrzehnts.",
-     "quellen": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle"
-      }
-     ]
-    },
-    {
-     "titel": "Deutschland führt bei europäischen Patenten, verliert aber bei Neuanmeldungen",
-     "text": "Laut einer aktuellen Auswertung belegt Deutschland weltweit Platz 2 hinter den USA bei den erteilten europäischen Patenten und bleibt damit Innovationsführer in Europa. Allerdings gibt es Warnsignale, da Deutschland bei den Neuanmeldungen an Boden verliert, während asiatische Länder wie China und Südkorea stark aufholen. Besonders in zukunftskritischen Bereichen wie der Digitalisierung und KI droht die deutsche Wirtschaft den Anschluss zu verlieren. Die IFA-Studie unterstreicht die Notwendigkeit, die Forschungs- und Entwicklungsanstrengungen zu intensivieren, um die Wettbewerbsfähigkeit langfristig zu sichern.",
-     "quellen": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Europaeische-Patente-Deutschland-fuehrt-in-Europa-Asien-holt-stark-auf-11555303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+       "name": "Golem",
+       "url": "https://www.golem.de/news/fraunhofer-studie-eu-braucht-fuer-klimaneutralitaet-keine-wundertechnik-2612-216245.html"
       }
      ]
     }
