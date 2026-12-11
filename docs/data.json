@@ -1,42 +1,80 @@
 {
- "erstellt": "2026-12-10T20:41:00.978155+00:00",
+ "erstellt": "2026-12-11T21:45:40.065280+00:00",
  "themen": [
   {
    "name": "Wirtschaft",
    "meldungen": [
     {
-     "titel": "US-Notenbank erhöht Leitzins trotz Trumps Kritik",
-     "text": "Die US-Notenbank Fed hat den Leitzins zum zweiten Mal in diesem Jahr angehoben, um der hartnäckigen Inflation von 3,7 % entgegenzuwirken. US-Präsident Trump hatte zuvor vehement eine Zinssenkung gefordert und seinen Wunschkandidaten Kevin Warsh für die Erhöhung scharf kritisiert. Die Entscheidung führte zu fallenden Kursen an der Wall Street und beim DAX, während der Dollar an Wert gewann. Anleger befürchten durch die restriktive Geldpolitik eine weitere Abschwächung der wirtschaftlichen Dynamik.",
+     "titel": "VW transformiert Standort Dresden zur Chip-Entwicklung",
+     "text": "Volkswagen plant, die Gläserne Manufaktur in Dresden von der Automontage auf die Entwicklung eigener Halbleiter umzustellen. Ab den 2030er-Jahren sollen dort mit Partnern Chips für Assistenzsysteme, Infotainment und Künstliche Intelligenz konstruiert werden. Der Grund für diesen radikalen Schwenk ist die strategische Fokussierung auf technologische Kernkomponenten für künftige Fahrzeuggenerationen. Infolgedessen werden die letzten Autos bereits 2025 in Dresden vom Band rollen, während die ersten Fahrzeuge mit den neuen Chips erst Anfang der 2030er-Jahre marktreif sein sollen.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html"
-      },
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"
-      },
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html"
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html"
       },
       {
        "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/federal-reserve-leitzins-inflation-donald-trump-ki-investitionen-li.3593374"
+       "url": "https://www.sueddeutsche.de/wirtschaft/vw-chips-dresden-volkswagen-autoindustrie-li.3594837"
       },
       {
-       "name": "Financial Times Deutschland",
-       "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
-      },
-      {
-       "name": "Financial Times Deutschland",
-       "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
+       "name": "Süddeutsche Wirtschaft",
+       "url": "https://www.sueddeutsche.de/wirtschaft/weihnachtsmaerkte-tokio-japan-weissbier-deutschland-li.3557688"
       }
      ]
     },
     {
-     "titel": "Staatsanwaltschaft fordert 13 Jahre Haft für Ex-Wirecard-Chef",
-     "text": "Im Wirecard-Strafprozess hat die Staatsanwaltschaft eine Freiheitsstrafe von 13 Jahren für den ehemaligen Vorstandsvorsitzenden Markus Braun gefordert. Auch für die beiden Mitangeklagten wurden mehrjährige Haftstrafen beantragt. Der Vorwurf lautet unter anderem auf gewerbsmäßigen Bandenbetrug. Das Verfahren nähert sich damit nach vier Jahren Prozessdauer seinem Ende.",
+     "titel": "Bundestag beschließt Spritpreisdeckel und Pflegereform",
+     "text": "Der Bundestag hat weitreichende Gesetze verabschiedet, darunter die Einführung eines Spritpreisdeckels und die Abschaffung der 12-Uhr-Regel für Tankstellen zum Jahreswechsel. Gleichzeitig wurde eine Pflegereform beschlossen, um eine Milliardenlücke in der Pflegeversicherung zu schließen und die Beiträge stabil zu halten. Warum diese Maßnahmen nötig sind, liegt im Fall der Pflege an drohenden Finanzierungsdefiziten und beim Sprit an der Entlastung der Verbraucher. Die Folgen sind höhere Kosten für Gutverdienende und Kinderlose in der Pflegeversicherung sowie eine veränderte Preisdynamik an den Tankstellen.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1699450.html"
+      }
+     ]
+    },
+    {
+     "titel": "Ölpreis fällt auf Vier-Monats-Tief nach Machtwechsel in Israel",
+     "text": "Der Preis für Brent-Rohöl ist um bis zu 7,1 % auf den niedrigsten Stand seit vier Monaten gefallen. Auslöser sind Hoffnungen auf eine Befriedung im Nahen Osten nach der Absetzung des israelischen Premierministers Netanjahu und US-Bestrebungen zur Begrenzung militärischer Verwicklungen. Die Märkte reagieren damit auf eine potenzielle Entspannung der geopolitischen Lage im Iran-Konflikt. Infolgedessen stabilisierten sich auch die US-Aktienmärkte, die zuvor unter Tech-Verlusten und Zinssorgen gelitten hatten.",
+     "quellen": [
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+      },
+      {
+       "name": "Financial Times Deutschland",
+       "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "titel": "Trump stellt Verlängerung der Zollpause für China in Aussicht",
+     "text": "US-Präsident Trump hat signalisiert, die im Januar auslaufende Zollpause im Handelsstreit mit China verlängern zu wollen. Geplant ist, die Gespräche mit Präsident Xi beim kommenden G20-Gipfel fortzusetzen. Hintergrund ist das Bemühen, eine weitere Eskalation des Handelskonflikts zu vermeiden, obwohl China 25 Jahre nach dem WTO-Beitritt weiterhin als schwieriger Partner gilt, der ausländische Firmen benachteiligt. Eine Verlängerung würde den internationalen Lieferketten vorerst Planungssicherheit verschaffen.",
+     "quellen": [
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html"
+      },
+      {
+       "name": "Tagesschau Wirtschaft",
+       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Staatsanwaltschaft fordert 13 Jahre Haft für Ex-Wirecard-Chef Braun",
+     "text": "Im Wirecard-Strafprozess hat die Staatsanwaltschaft nach vier Jahren Verfahrensdauer eine Haftstrafe von 13 Jahren für den ehemaligen Vorstandsvorsitzenden Markus Braun gefordert. Auch für die Mitangeklagten werden mehrjährige Gefängnisstrafen verlangt. Die Anklage begründet dies mit dem massiven Betrugsskandal um den kollabierten Zahlungsdienstleister. Das Urteil wird wegweisend für die Aufarbeitung eines der größten Wirtschaftsskandale der deutschen Geschichte sein.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
@@ -45,94 +83,26 @@
       {
        "name": "Süddeutsche Wirtschaft",
        "url": "https://www.sueddeutsche.de/wirtschaft/wirecard-markus-braun-prozess-staatsanwaltschaft-urteil-li.3593158"
-      },
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html"
       }
      ]
     },
     {
-     "titel": "Mercedes-Beschäftigte akzeptieren längere Arbeitszeiten",
-     "text": "Die Belegschaft von Mercedes-Benz hat im Rahmen eines „Zukunftspakets“ einer Erhöhung der Wochenarbeitszeit von 35 auf 37,5 Stunden zugestimmt. Dieser Lohnverzicht erfolgt ohne finanziellen Ausgleich, um die Wettbewerbsfähigkeit zu sichern und den Erhalt aller deutschen Werke zu garantieren. Im Gegenzug fordert die IG Metall nun auch Sparbeiträge vonseiten des Vorstands. Der Aufsichtsrat hat dem Paket bereits zugestimmt.",
+     "titel": "EEG-Reform und Netzpaket kurz vor Jahresende verabschiedet",
+     "text": "Nach monatelangen Koalitionsverhandlungen hat der Bundestag die EEG-Reform sowie ein umfassendes Netzpaket für Wind- und Solarstrom beschlossen. Wirtschaftsministerin Reiche musste dabei Zugeständnisse machen, um die Einigung innerhalb der Regierung zu sichern. Ziel der Reform ist die Beschleunigung des Ausbaus erneuerbarer Energien und die Stabilisierung der Stromnetze. Die Folgen sind neue regulatorische Rahmenbedingungen für Energieerzeuger und Netzbetreiber ab dem kommenden Jahr.",
      "quellen": [
       {
        "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html"
-      },
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/mercedes-benz-ig-metall-arbeitszeit-tarifverhandlungen-autoindustrie-li.3594110"
+       "url": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html"
       }
      ]
     },
     {
-     "titel": "Rechtsrahmen für digitalen Euro bis 2029 steht",
-     "text": "EU-Parlament und Mitgliedstaaten haben sich auf den rechtlichen Rahmen für den digitalen Euro geeinigt, der ab 2029 als Ergänzung zum Bargeld eingeführt werden soll. Ziel ist es, die europäische Souveränität im Zahlungsverkehr zu stärken und die Abhängigkeit von US-Anbietern wie Visa oder PayPal zu verringern. Das Projekt befand sich jahrelang in der Vorbereitung. Bargeld soll durch die Einführung der elektronischen Alternative nicht abgeschafft werden.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html"
-      },
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/eu-bargeld-scheine-muenzen-paypal-ezb-geldautomaten-zugang-li.3593887"
-      }
-     ]
-    },
-    {
-     "titel": "Nvidia warnt vor Strafen und schlägt Chip-Vermietung vor",
-     "text": "Der Chipkonzern Nvidia befürchtet hohe Strafen im Zusammenhang mit Lieferungen an einen Kunden in Taiwan und möglichen Schmuggelvorwürfen. CEO Jensen Huang schlug vor US-Abgeordneten vor, Chips künftig an ausländische Kunden zu vermieten, um illegale Weiterverkäufe zu verhindern. Aufgrund der Risiken und „mangelnden Urteilsvermögens“ wurde Huangs Vergütung gekürzt. Die Liste der Geschäftsrisiken für Nvidia hat sich laut Quartalsbericht verdreifacht.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
-      },
-      {
-       "name": "Financial Times Deutschland",
-       "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
-      },
-      {
-       "name": "Financial Times Deutschland",
-       "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1"
-      },
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/bitcoin-cloudflare-verschluesselung-kryptowaehrung-geruechte-gruende-li.3593629"
-      }
-     ]
-    },
-    {
-     "titel": "PWC zahlt Millionen-Bußgeld wegen überhöhter Staatsrechnungen",
-     "text": "Die Wirtschaftsprüfungsgesellschaft PWC muss ein Bußgeld in Millionenhöhe leisten, nachdem Unregelmäßigkeiten bei der Abrechnung von Beratungsmandaten für deutsche Bundesbehörden bekannt wurden. Laut PWC gab es Diskrepanzen zwischen den tatsächlich geleisteten und den abgerechneten Arbeitszeiten. Betroffen sind Mandate für verschiedene Ministerien und Behörden. Das Unternehmen räumte die Fehler ein, was nun finanzielle Konsequenzen nach sich zieht.",
+     "titel": "PwC zahlt 130 Millionen Euro Bußgeld wegen Abrechnungsfehlern",
+     "text": "Das Beratungsunternehmen PwC hat einem Bußgeld in Höhe von 130 Millionen Euro zugestimmt. Dem Unternehmen wird vorgeworfen, Behörden über Jahre hinweg zu hohe Rechnungen gestellt zu haben. Warum PwC diesen Vergleich eingeht, liegt im Bestreben, langwierige Rechtsstreitigkeiten zu beenden und den massiven Imageschaden zu begrenzen. Die Folge wird voraussichtlich eine erschwerte Akquise künftiger öffentlicher Aufträge für die Wirtschaftsprüfungsgesellschaft sein.",
      "quellen": [
       {
        "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/pwc-bussgeld-wirtschaftspruefer-bundesbehoerden-beratungsmandate-li.3594085"
-      }
-     ]
-    },
-    {
-     "titel": "Deutschland führt bei KI-Patenten in der Medizin",
-     "text": "Innerhalb Europas nimmt Deutschland die Spitzenposition bei Patentanmeldungen für Künstliche Intelligenz im medizinischen Bereich ein. Weltweit liegt Europa in diesem Sektor auf dem zweiten Platz hinter den USA. Die Fortschritte in der Medizin werden maßgeblich durch KI-Anwendungen getrieben. Dies unterstreicht die Bedeutung des Standorts für technologische Innovationen im Gesundheitswesen.",
-     "quellen": [
-      {
-       "name": "Süddeutsche Wirtschaft",
-       "url": "https://www.sueddeutsche.de/wirtschaft/ki-medizin-patente-deutschland-europa-li.3594015"
-      }
-     ]
-    },
-    {
-     "titel": "Trump plant Verlängerung der Zollpause mit China",
-     "text": "US-Präsident Trump hat in Aussicht gestellt, die im Januar auslaufende Frist für die Zollpause im Handelsstreit mit China zu verlängern. Weitere Gespräche mit Präsident Xi sind am Rande des G20-Gipfels geplant. Experten betonen die Notwendigkeit gezielter Zölle, da Chinas Industriepolitik globale Marktverzerrungen verstärke. Eine Einigung könnte die weltweiten Lieferketten vorerst stabilisieren.",
-     "quellen": [
-      {
-       "name": "Tagesschau Wirtschaft",
-       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html"
-      },
-      {
-       "name": "Financial Times Deutschland",
-       "url": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c"
+       "url": "https://www.sueddeutsche.de/wirtschaft/pwc-wirtschaftspruefer-bussgeld-betrug-oeffentliche-auftraege-li.3594096"
       }
      ]
     }
@@ -143,98 +113,90 @@
    "name": "Logistik",
    "meldungen": [
     {
-     "titel": "Frachtkapazitäten werden knapp – Spotraten steigen",
-     "text": "Nach Thanksgiving ist das Frachtvolumen überraschend um 20 % gestiegen, was zu einem erheblichen Kapazitätsengpass führt. Die Spotraten sind in der Folge um 14 % gestiegen, obwohl die Dieselpreise im gleichen Zeitraum um 13 % sanken. Dies verdeutlicht, dass der Markt aktuell primär durch mangelnde Kapazitäten und nicht durch Treibstoffkosten getrieben wird. Verlader und Broker zeigen sich von der Stärke des diesjährigen Weihnachtsgeschäfts überrascht.",
+     "titel": "Rekordwerte im US-Mexiko-Handel und globalen Containerumschlag",
+     "text": "Der bilaterale Handel zwischen den USA und Mexiko stieg im Oktober um 33 % auf den Rekordwert von 103,7 Milliarden US-Dollar, womit Mexiko der wichtigste US-Handelspartner bleibt. Parallel dazu erreichte das globale Containervolumen mit 17,89 Millionen TEU im Oktober einen neuen monatlichen Höchststand. Ursache für diese Entwicklungen ist eine robuste Nachfrage trotz hoher Frachtraten. Für die Logistikbranche bedeutet dies eine anhaltend hohe Auslastung der Kapazitäten bei gleichzeitigem Kostendruck.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/shippers-are-screaming-freight-capacity-crunch-is-here"
+       "url": "https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october"
       },
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/december-freight-peak-is-here-rates-are-moving-up"
+       "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year"
       }
      ]
     },
     {
-     "titel": "Dieselpreise sinken deutlich bei bleibenden Risiken",
-     "text": "Die Dieselpreise sind innerhalb von fünf Wochen um etwa einen US-Dollar gefallen, wobei Preise unter fünf Dollar pro Gallone zunehmend verbreitet sind. Trotz dieses Rückgangs warnen Experten vor einer schnellen Trendumkehr durch geopolitische Risiken in der Straße von Hormus oder eine steigende Nachfrage aus China. Für Transportunternehmen bedeutet die aktuelle Lage eine kurzfristige Entlastung der Betriebskosten. Die Marktvolatilität bleibt jedoch aufgrund der globalen Unsicherheiten hoch.",
+     "titel": "Prognose: Truckload-Raten steigen 2027 zweistellig",
+     "text": "Analysten erwarten für das Jahr 2027 einen Anstieg der Truckload-Kontraktraten im zweistelligen Prozentbereich. Grund hierfür ist eine weitere Verknappung des Angebots durch strengere regulatorische Durchsetzungen, die zur Marktbereinigung führen. Trotz einer derzeit eher verhaltenen Nachfrage wird die Angebotsseite den Preis treiben. Verlader müssen sich daher auf signifikant höhere Transportkosten in ihren Budgets für 2027 einstellen.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back"
+       "url": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave"
       }
      ]
     },
     {
-     "titel": "US-Schienengüterverkehr erreicht Rekordniveau",
-     "text": "Der US-Schienenverkehr verzeichnete den erfolgreichsten November seiner Geschichte, getrieben durch massive Zuwächse bei intermodalen Volumen und Industriegütern wie Stahl. Die Association of American Railroads (AAR) meldet historische Höchstwerte, was als Indikator für eine robuste makroökonomische Entwicklung gewertet wird. Besonders die starke Performance im intermodalen Sektor stützt die Logistikketten während der Hochsaison. Dies deutet auf eine Verlagerung von der Straße auf die Schiene bei Langstreckentransporten hin.",
+     "titel": "BMW zahlt 24 Millionen Dollar wegen Umgehung von US-Zöllen",
+     "text": "Der Automobilhersteller BMW hat zugestimmt, fast 24 Millionen US-Dollar Strafe zu zahlen, um Vorwürfe der Zollhinterziehung beizulegen. Das Unternehmen soll für Dachrelings des Modells X7 falsche Ursprungsländer angegeben haben, um Section-301-Zölle zu vermeiden. Die US-Justizbehörden begründen die Strafe mit der vorsätzlichen Falschdeklaration zur Kostenersparnis. Dies führt zu einer verschärften Beobachtung der Lieferketten-Compliance durch US-Behörden.",
+     "quellen": [
+      {
+       "name": "Supply Chain Dive",
+       "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/"
+      }
+     ]
+    },
+    {
+     "titel": "Cyberangriff auf DHL-Systeme gemeldet",
+     "text": "Die DHL Group hat einen Sicherheitsvorfall gemeldet, bei dem externe Akteure in IT-Systeme eingedrungen sind. Das Unternehmen ist damit der jüngste Fall in einer Reihe von Logistikkonzernen, die Ziel von Cyberattacken wurden. Warum der Angriff erfolgreich war und welche Daten genau betroffen sind, wird derzeit noch untersucht. Die Folgen könnten Verzögerungen in der Abwicklung und notwendige Investitionen in die IT-Sicherheit sein.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/u-s-rail-traffic-surges-the-best-november-ever"
+       "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party"
       }
      ]
     },
     {
-     "titel": "Amazon testet Lieferroboter für die letzte Meile",
-     "text": "In Texas erprobt Amazon derzeit autonome Roboter, die Zusteller bei der Paketauslieferung unterstützen sollen. Die Technologie befindet sich noch in einer frühen Entwicklungsphase, soll aber langfristig die Sicherheit der Mitarbeiter erhöhen und die Effizienz auf der letzten Meile steigern. Parallel dazu entwickeln Startups wie Minimal bereits schwerere autonome Lieferfahrzeuge mit bis zu 200 kg Nutzlast für den Einsatz ab 2028. Amazon investiert damit weiter massiv in die Automatisierung seiner Logistikkette.",
+     "titel": "396-Millionen-Urteil gegen Logistikmakler TQL wegen Betrugs",
+     "text": "In New Mexico wurde der Logistikriese TQL zu einer Schadensersatzzahlung von insgesamt 396 Millionen US-Dollar verurteilt. Hintergrund ist ein Fall von sogenanntem „Double-Brokering“, bei dem Frachtaufträge unzulässig weitergereicht wurden. Das Gericht wertete dies als schwerwiegendes Fehlverhalten des Maklers. Dieses „nukleare Urteil“ könnte die Haftungsrisiken und Versicherungskosten für die gesamte Broker-Branche massiv erhöhen.",
      "quellen": [
+      {
+       "name": "FreightWaves",
+       "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering"
+      }
+     ]
+    },
+    {
+     "titel": "Amazon testet Lieferroboter und weitet Lebensmittel-Zustellung aus",
+     "text": "Amazon hat in Texas Tests mit Robotern gestartet, die Zustellfahrer bei der Auslieferung unterstützen sollen, um die Sicherheit und Effizienz zu erhöhen. Gleichzeitig wurde der Same-Day-Lieferservice für frische Lebensmittel auf hunderte neue Märkte ausgeweitet. Warum Amazon diese Technik forciert, liegt im Ziel, die Kosten der „letzten Meile“ zu senken. Die Folge ist eine zunehmende Automatisierung im urbanen Lieferverkehr.",
+     "quellen": [
+      {
+       "name": "Supply Chain Dive",
+       "url": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/"
+      },
       {
        "name": "Supply Chain Dive",
        "url": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/"
-      },
-      {
-       "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle"
-      },
-      {
-       "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas"
       }
      ]
     },
     {
-     "titel": "FMCSA plant strengere Transparenzregeln für Frachtbörsen",
-     "text": "Ein neuer Regelungsvorschlag der US-Behörde FMCSA könnte digitale Frachtbörsen (Load Boards) rechtlich als Broker einstufen. Dies würde neue Pflichten zur Dokumentation von Fahrzeugdaten, Trailern und Fahrgestellnummern (VIN) für jede Ladung nach sich ziehen. Zudem sieht der Entwurf eine fünftägige Frist zur Vorlage von Aufzeichnungen vor und verbietet den Verzicht auf Transparenzrechte. Die Branche befürchtet durch diese Chain-of-Custody-Anforderungen einen erheblichen administrativen Mehraufwand.",
+     "titel": "Regulierungsbehörde setzt Zeitplan für Bahn-Fusion fest",
+     "text": "Das Surface Transportation Board hat den Zeitplan für die Prüfung von 54 Bedingungsanträgen im Rahmen der geplanten Fusion von Union Pacific und Norfolk Southern festgelegt. Die Behörde reagiert damit auf zahlreiche Anträge von Marktteilnehmern, die Wettbewerbsnachteile befürchten. Ziel ist eine geordnete Prüfung der Auswirkungen auf den US-Schienenverkehr. Die Entscheidung wird maßgeblich die künftige Marktstruktur des nordamerikanischen Schienengüterverkehrs beeinflussen.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/are-load-boards-now-brokers-fmcsa-rule-shock"
+       "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests"
       }
      ]
     },
     {
-     "titel": "Massiver Rückgang der aktiven Lkw-Kapazitäten",
-     "text": "Daten der FMCSA zeigen einen Rückgang von 106.500 aktiven Zugmaschinen im Markt, was primär auf das Ausscheiden kleinerer Flotten zurückzuführen ist. Dieser Kapazitätsabbau ist nicht auf mangelnde Nachfrage, sondern auf wirtschaftlichen Druck und steigende Betriebskosten für Kleinunternehmer zurückzuführen. Die sinkende Anzahl an verfügbaren Fahrzeugen trägt zur aktuellen Verknappung bei und treibt die Akzeptanzraten für Kontraktfracht nach oben. Marktbeobachter nutzen SONAR-Daten, um die Diskrepanz zwischen registrierter und tatsächlich aktiver Kapazität zu analysieren.",
+     "titel": "Diesel-Volatilität belastet Margen von Logistikbrokern",
+     "text": "Das Jahr 2026 verzeichnet die höchste Volatilität der Dieselpreise seit 1994, mit einem Rekordwert von 6,529 US-Dollar im September. Diese Schwankungen führen zu Problemen bei Treibstoffzuschlägen, da Abrechnungszyklen und tatsächliche Kosten oft nicht übereinstimmen. Warum dies geschieht, liegt an instabilen Energiemärkten und zeitversetzten Anpassungsmechanismen. Die Folge ist ein erheblicher Margendruck für Broker, deren Kalkulationen durch die wöchentlichen Preisänderungen entwertet werden.",
      "quellen": [
       {
        "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/106500-trucks-gone-what-fmcsa-data-misses"
-      }
-     ]
-    },
-    {
-     "titel": "KI-gestützte Rechnungsprüfung bei J.B. Hunt",
-     "text": "Der Logistikriese J.B. Hunt hat gemeinsam mit Groundtruth eine KI-Plattform eingeführt, die Frachtrechnungen automatisiert gegen Verträge und Sendungsdaten prüft. Ziel ist es, Unterfakturierung und Umsatzverluste (Revenue Leakage) zu vermeiden, die in der komplexen Logistikabrechnung häufig vorkommen. Die Technologie adressiert die Herausforderungen manueller Abrechnungsprozesse und soll die Genauigkeit der Finanzströme erhöhen. Dies ist ein weiterer Schritt zur Digitalisierung administrativer Back-Office-Prozesse in der Logistik.",
-     "quellen": [
-      {
-       "name": "FreightWaves",
-       "url": "https://www.freightwaves.com/news/j-b-hunts-new-ai-fixes-freight-invoicing"
-      }
-     ]
-    },
-    {
-     "titel": "Sorge um neue US-Importregeln zum Jahreswechsel",
-     "text": "Logistikverbände drängen die US-Zollbehörde CBP, die für den 5. Januar geplante Einführung neuer Beschränkungen für ausländische Importeure zu verschieben. Die Branche befürchtet Störungen in den Lieferketten, da die Vorbereitungszeit für die komplexen Regeländerungen als zu kurz erachtet wird. Die neuen Vorschriften zielen auf eine strengere Kontrolle von Importen ab, könnten aber kurzfristig zu Verzögerungen an den Grenzen führen. Unternehmen müssen ihre Sourcing-Strategien und Zollprozesse entsprechend anpassen.",
-     "quellen": [
-      {
-       "name": "Supply Chain Dive",
-       "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/"
-      },
-      {
-       "name": "Supply Chain Dive",
-       "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/"
+       "url": "https://www.freightwaves.com/news/fuel-surcharge-whiplash"
       }
      ]
     }
@@ -245,68 +207,108 @@
    "name": "Politik",
    "meldungen": [
     {
-     "titel": "AfD-Regierung in Sachsen-Anhalt tritt Amt an",
-     "text": "Mit Ulrich Siegmund stellt die AfD in Sachsen-Anhalt erstmals einen Ministerpräsidenten und nahm damit auch erstmals an der Ministerpräsidentenkonferenz teil. Die neue Regierung hat umgehend eine Haushaltssperre für alle nicht rechtlich zwingenden Ausgaben verhängt und plant die Kündigung der Medienstaatsverträge. Experten warnen vor einer Gefährdung des Verfassungsschutzes und einem Umbau der Landesverwaltung, während die Opposition und Verbände wie der DJV die Schritte scharf kritisieren. CDU-Politiker Mohring wird trotz Ausschlussdrohung seiner Partei Staatssekretär unter Siegmund.",
+     "titel": "Machtwechsel in Israel: Eisenkot ersetzt Netanjahu",
+     "text": "Gadi Eisenkot ist neuer Premierminister Israels und löst damit Benjamin Netanjahu ab, der zum Protest gegen die neue Minderheitsregierung aufruft. Eisenkot, ein ehemaliger Generalstabschef, führt ein Kabinett aus verschiedenen politischen Lagern an und verspricht eine Heilung der gesellschaftlichen Spaltung. Ursache für den Wechsel war der politische Sturz Netanjahus nach massiver Kritik. Die internationale Gemeinschaft hofft nun auf eine politische Annäherung, während im Inland Tumulte im Parlament den Start der neuen Regierung prägen.",
      "quellen": [
       {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html"
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html"
       },
       {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html"
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
       },
       {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-verfassungsschutz-102.html"
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html"
       },
       {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html"
-      },
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-beamte-100.html"
-      },
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+       "name": "Tagesschau Ausland",
+       "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html"
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/merz-siegmund-ministerpraesidentenkonferenz-afd-kanzleramt-li.3594208"
+       "url": "https://www.sueddeutsche.de/politik/podcast-alles-politik-afd-sachsen-anhalt-friedrich-merz-ulrich-siegmund-li.3582638"
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/sz-podcast-deutsch-amerikanische-freundschaft-man-erkennt-nicht-immer-sofort-wenn-etwas-grosses-geschieht-li.3592055"
+       "url": "https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3594464"
       }
      ]
     },
     {
-     "titel": "Machtwechsel in Israel: Eisenkot löst Netanjahu ab",
-     "text": "Der ehemalige Militärchef Gadi Eisenkot hat Benjamin Netanjahu als israelischen Premierminister abgelöst, nachdem er eine neue Koalition bilden konnte. Eisenkot kündigte einen Kurswechsel an, der eine Untersuchung des Behördenversagens am 7. Oktober sowie die Umsetzung des Gaza-Friedensplans von US-Präsident Trump umfasst. Parallel dazu hat das Parlament wesentliche Teile der umstrittenen Justizreform von 2021 gekippt. Die neue Regierung steht vor der Herausforderung, in einer schwierigen Sicherheitslage Kompromisse zu finden.",
+     "titel": "Trump verkündet befristete Waffenruhe für die Ukraine",
+     "text": "Laut US-Präsident Trump haben sich Wladimir Putin und Wolodymyr Selenskyj auf zwei zeitlich begrenzte Feuerpausen geeinigt. Die Kämpfe sollen vom 31. Dezember bis 2. Januar sowie vom 6. bis 8. Januar ruhen. Warum diese Einigung zustande kam, wird auf ein „produktives“ Telefonat zwischen Trump und Putin zurückgeführt. Die Ukraine hat ihre Bereitschaft signalisiert, was Hoffnung auf eine kurzzeitige Entlastung der Zivilbevölkerung während der Feiertage weckt.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
-      },
-      {
-       "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"
+       "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-premierminister-regierung-li.3594457"
+       "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-trump-putin-feuerpause-waffenruhe-weihnachten-li.3585810"
       },
       {
        "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-israel-eisenkot-koalition-abstimmung-li.3591188"
+       "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-putin-stimmt-laut-trump-zeitlich-begrenzten-waffenruhen-zu-li.3594981"
       }
      ]
     },
     {
-     "titel": "EU beschließt Vorrang für Militärtransporte",
-     "text": "Die EU-Mitgliedstaaten haben sich auf ein Notfallsystem geeinigt, das Militärtransporten im Krisenfall Vorrang auf der Schiene einräumt. In solchen Situationen müssen Personenzüge warten, um Panzern und anderem militärischem Gerät den Vortritt zu lassen. Deutschland kommt aufgrund seiner geografischen Lage eine Schlüsselrolle bei der Umsetzung dieser Logistikstrategie zu. Die Maßnahme ist Teil einer verstärkten Ausrichtung der europäischen Infrastruktur auf Verteidigungsbedarfe.",
+     "titel": "Lars Klingbeil kandidiert nicht erneut für SPD-Vorsitz",
+     "text": "SPD-Chef Lars Klingbeil hat angekündigt, auf dem Parteitag im Januar nicht mehr für den Vorsitz zu kandidieren. Er begründet diesen Schritt mit einer gründlichen Abwägung seiner persönlichen Zukunft und der strategischen Ausrichtung der Partei. In der SPD wird nun über die Nachfolge diskutiert, wobei Namen wie Manuela Schwesig und Hubertus Heil fallen. Die Folge ist eine personelle Neuaufstellung der SPD-Spitze in einer Phase schlechter Umfragewerte.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+      },
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/spd-parteivorsitz-lars-klingbeil-verzicht-li.3594942"
+      }
+     ]
+    },
+    {
+     "titel": "AfD-Regierung in Sachsen-Anhalt unter Druck",
+     "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten sieht sich die Minderheitsregierung mit dem Regierungsalltag und Sparzwängen konfrontiert. Eine geplante Staatssekretärin trat ihr Amt wegen privater Unternehmensbeteiligungen nicht an, zudem wird über den Ausschluss des CDU-Politikers Mohring aus seiner Partei beraten, da er der AfD-Regierung beigetreten ist. Warum die Lage angespannt ist, liegt an der Einstufung des Landesverbands als gesichert rechtsextrem. Die Folge sind verstärkte Bemühungen um ein AfD-Verbotsverfahren auf Bundesebene.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
+      },
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html"
+      },
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/ulrich-siegmund-sachsen-anhalt-afd-haushaltssperre-ministerpraesident-li.3594698"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-staatssekretaerin-absage-einsparung-li.3591920"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-ulrich-siegmund-afd-kabinett-sachsen-anhalt-li.3594789"
+      },
+      {
+       "name": "Süddeutsche Politik",
+       "url": "https://www.sueddeutsche.de/politik/podcast-alles-politik-afd-sachsen-anhalt-friedrich-merz-ulrich-siegmund-li.3582638"
+      }
+     ]
+    },
+    {
+     "titel": "EU beschließt Vorrang für Militärtransporte im Krisenfall",
+     "text": "Die EU-Mitgliedstaaten haben sich auf ein Notfallsystem geeinigt, das Militärtransporten auf der Schiene Vorrang vor dem Personenverkehr einräumt. In Krisenzeiten müssen Züge mit Panzern und Ausrüstung bevorzugt behandelt werden, während Passagierzüge warten müssen. Grund für diese Maßnahme ist die notwendige Erhöhung der militärischen Mobilität innerhalb Europas. Deutschland kommt dabei aufgrund seiner geografischen Lage eine zentrale logistische Schlüsselrolle zu.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
@@ -315,64 +317,32 @@
      ]
     },
     {
-     "titel": "Putin gibt sich bei Jahrespressekonferenz siegessicher",
-     "text": "In seiner jährlichen Pressekonferenz bezeichnete Russlands Präsident Putin die Einnahme des Donbass als „unausweichlich“ und schwor das Volk auf eine Fortsetzung des Krieges ein. Trotz strenger Kontrolle stellten Bürger vermehrt Fragen nach einem Ende der „speziellen Militäroperation“. Putin nannte Bedingungen für ein Ende der Kämpfe und kritisierte Europa scharf. Gleichzeitig warnt die Ukraine vor einer massiven russischen Aufrüstung in Kaliningrad an der Grenze zu Polen und Litauen.",
+     "titel": "Wohngeldreform: Keine Erhöhung im Jahr 2027",
+     "text": "Der Bundestag hat beschlossen, die eigentlich alle zwei Jahre anstehende Erhöhung des Wohngelds für das Jahr 2027 einmalig auszusetzen. Die schwarz-rote Koalition begründet dies mit notwendigen Sparmaßnahmen im Bundeshaushalt. Auf direkte Kürzungen der bestehenden Leistungen wird jedoch verzichtet. Für Bezieher bedeutet dies real sinkende Unterstützung, da die Inflation bei den Wohnkosten nicht durch höhere Zuschüsse ausgeglichen wird.",
+     "quellen": [
+      {
+       "name": "Tagesschau Inland",
+       "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "EU verbannt russische Teams von Sportwettbewerben",
+     "text": "Im Rahmen neuer Sanktionen hat die EU beschlossen, russische Mannschaften von allen Sportwettbewerben innerhalb der Union auszuschließen. Ausnahmen soll es lediglich für Einzelsportler unter bestimmten Bedingungen geben. Warum diese Verschärfung erfolgt, liegt im anhaltenden Krieg gegen die Ukraine und dem Ziel, den politischen Druck auf Moskau zu erhöhen. Dies führt zu einer weiteren Isolation Russlands im internationalen Sportbetrieb.",
      "quellen": [
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html"
-      },
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-kaliningrad-russland-li.3585810"
-      },
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/russland-krieg-ukraine-putin-jahrespressekonferenz-buergerfragen-europa-li.3594008"
+       "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
       }
      ]
     },
     {
-     "titel": "Bundestag beschließt Widerspruchslösung bei Organspenden",
-     "text": "In Deutschland gilt künftig die Widerspruchslösung: Jeder Bürger wird automatisch zum potenziellen Organspender, sofern er zu Lebzeiten nicht ausdrücklich widerspricht. Während Ärzteverbände die Entscheidung als wegweisend für die Rettung von Leben begrüßen, kommt von Patientenschützern Kritik an der automatischen Einbeziehung. Die Neuregelung soll den chronischen Mangel an Spenderorganen in Deutschland beheben. Bisher war eine aktive Zustimmung notwendig.",
+     "titel": "Ursula von der Leyen plant Rückzug für 2029",
+     "text": "EU-Kommissionspräsidentin Ursula von der Leyen hat angekündigt, nach Ablauf ihrer aktuellen Amtszeit im Jahr 2029 nicht erneut zu kandidieren. Als Grund nennt sie den Wunsch, mehr Zeit für ihre Familie und Enkelkinder zu haben. Damit endet 2029 eine Ära an der Spitze der EU-Exekutive. Die Ankündigung leitet frühzeitig die Debatte um die künftige personelle Führung der Europäischen Union ein.",
      "quellen": [
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Reform des Baugesetzbuchs für schnelleres Wohnen",
-     "text": "Der Bundestag hat eine umfassende Reform des Baugesetzbuchs verabschiedet, um Planungsverfahren zu beschleunigen und den Wohnungsbau zu vereinfachen. Die Neuregelung ermöglicht es unter anderem, Schrottimmobilien leichter zu enteignen und Naturschutzbelange in bestimmten Fällen zurückzustellen. Während die schwarz-rote Koalition von einem Durchbruch spricht, kritisieren Umweltschützer und die Opposition die Aufweichung von Standards. Ziel ist es, den akuten Wohnungsmangel in Ballungsräumen schneller zu bekämpfen.",
-     "quellen": [
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html"
-      },
       {
        "name": "Tagesschau Ausland",
-       "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Geldstrafe für Ex-Minister Scheuer wegen Maut-Aussage gefordert",
-     "text": "Die Staatsanwaltschaft fordert eine Geldstrafe von 54.000 Euro gegen den ehemaligen Verkehrsminister Andreas Scheuer. Ihm wird vorgeworfen, vor dem Untersuchungsausschuss zur gescheiterten Pkw-Maut eine Falschaussage getätigt zu haben. Die Ermittler sind überzeugt, dass Scheuer über den Zeitpunkt von Warnungen seitens der Betreiberfirmen gelogen hat. Das Verfahren ist eine weitere Folge des politisch und finanziell kostspieligen Maut-Projekts.",
-     "quellen": [
-      {
-       "name": "Tagesschau Inland",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html"
-      }
-     ]
-    },
-    {
-     "titel": "Von der Leyen kündigt Rückzug für 2029 an",
-     "text": "EU-Kommissionspräsidentin Ursula von der Leyen hat bekannt gegeben, dass sie nach Ablauf ihrer aktuellen Amtszeit im Jahr 2029 nicht für eine dritte Periode kandidieren wird. Nach dann zehn Jahren an der Spitze der EU-Behörde wolle sie das Amt abgeben. Diese Ankündigung schafft frühzeitig Klarheit über die künftige personelle Aufstellung der EU-Führung. Von der Leyen ist die erste Frau in dieser Position.",
-     "quellen": [
-      {
-       "name": "Süddeutsche Politik",
-       "url": "https://www.sueddeutsche.de/politik/ursula-von-der-leyen-eu-kommission-bruessel-ende-amtszeit-li.3594453"
+       "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
       }
      ]
     }
@@ -383,90 +353,82 @@
    "name": "KI und Technik",
    "meldungen": [
     {
-     "titel": "Münchner Firma plant 25-Milliarden-Euro KI-Fabrik",
-     "text": "Das Unternehmen Brinell Compute plant den Bau eines massiven Rechenzentrums in Bulgarien mit einer Leistung von einem Gigawatt. Das Projektvolumen wird auf 25 Milliarden Euro geschätzt und soll eine zentrale Infrastruktur für KI-Anwendungen in Europa schaffen. Hinter dem Vorhaben steht ein Newcomer aus München, der den Balkan als strategischen Standort für die Telekommunikation und Datenverarbeitung nutzen will. Es wäre eines der größten Technologieprojekte in der Region.",
-     "quellen": [
-      {
-       "name": "Golem",
-       "url": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html"
-      }
-     ]
-    },
-    {
-     "titel": "EU verschärft Regeln für Online-Handel und KI",
-     "text": "Der geplante European Product Act soll den Online-Handel strenger regulieren und umfasst erstmals auch Software und Künstliche Intelligenz. Vorgesehen sind digitale Produktpässe sowie verstärkte Prüfpflichten für Online-Marktplätze, um die Sicherheit und Transparenz zu erhöhen. Auch Regeln für das Refurbishing von Geräten werden angepasst. Zwischen den EU-Institutionen gibt es jedoch noch Streit über das Ausmaß der neuen Pflichten für Plattformbetreiber.",
-     "quellen": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Produktpass-und-Plattform-Checks-EU-will-Online-Handel-schaerfer-pruefen-11556708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ]
-    },
-    {
-     "titel": "Google integriert neue Gemini-Transkriptionsmodelle",
-     "text": "Google hat zwei neue KI-Modelle für die Audiotranskription vorgestellt, die direkt in die Gemini-App integriert werden. Die Modelle „Transcribe Live 1“ und „Transcribe 1“ sollen eine deutlich höhere Genauigkeit bieten und unterstützen bis zu 1.000 benutzerdefinierte Fachbegriffe. Damit zielt Google auf eine verbesserte Verarbeitung komplexer Audioinhalte in Echtzeit ab. Die Funktionen stehen Nutzern innerhalb der bestehenden App-Infrastruktur zur Verfügung.",
+     "titel": "OpenAI stellt GPT-6.3 Astra mit nativem Video-Verständnis vor",
+     "text": "OpenAI hat das neue KI-Modell GPT-6.3 Astra veröffentlicht, das erstmals Video- und Audioinhalte nativ verarbeiten kann. Bisher mussten diese Daten mühsam in Einzelbilder und Transkripte zerlegt werden, was nun entfällt. Warum dies ein Durchbruch ist, liegt in der direkten Wahrnehmung von Bewegung und Ton, was die Effizienz massiv steigert. Die Folge ist eine deutlich flüssigere und präzisere Interaktion der KI mit ihrer Umwelt in Echtzeit.",
      "quellen": [
       {
        "name": "The Verge",
-       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
       }
      ]
     },
     {
-     "titel": "Erweiterte Befugnisse für Hackbacks ab 2027",
-     "text": "Ab dem Jahr 2027 sollen der Bundesnachrichtendienst (BND) und der Verfassungsschutz weitreichende Befugnisse für aktive Eingriffe in IT-Systeme erhalten. Diese sogenannten „Hackbacks“ erlauben es den Behörden, nicht nur zu beobachten, sondern aktiv gegen Cyberbedrohungen vorzugehen. Kritiker äußern verfassungsrechtliche Bedenken gegen die Reform, da sie die Grenze zwischen Verteidigung und Angriff verwische. Die Aufrüstung ist Teil einer neuen Sicherheitsstrategie des Bundes.",
+     "titel": "Bundestag beschließt digitalen Kassenbon ab 2028",
+     "text": "Ab dem Jahr 2028 entfällt in Deutschland die Pflicht zur Ausgabe von Papierbons; der digitale Kassenbon via QR-Code soll zum Standard werden. Ziel der gesetzlichen Neuregelung ist die Reduzierung von Bürokratie und Papiermüll für Unternehmen und Verbraucher. Warum die Umstellung erst 2028 erfolgt, liegt an den notwendigen technischen Anpassungsfristen für den Handel. Infolgedessen wird die Digitalisierung des Point-of-Sale weiter vorangetrieben.",
      "quellen": [
       {
        "name": "heise online",
-       "url": "https://www.heise.de/hintergrund/Hackbacks-KI-Analysen-Co-Wie-BND-und-Verfassungsschutz-aufgeruestet-werden-11545979.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+       "url": "https://www.heise.de/news/Bundestag-Kassenbon-wird-digital-ab-2028-keine-Papierpflicht-mehr-11558088.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ]
     },
     {
-     "titel": "SSD-Preise sinken drastisch durch hohen Verkaufsdruck",
-     "text": "Die Preise für SSD-Speichermedien mit Kapazitäten bis zu 1 Terabyte sind zuletzt um bis zu 25 % gefallen. Grund hierfür ist ein massiver Verkaufsdruck bei den Händlern, die Lagerbestände bestimmter Modelle schnell abbauen wollen. Im Gegensatz dazu hat Fairphone die Preise für seine neue Smartphone-Serie um 100 Euro erhöht und begründet dies mit gestiegenen Kosten für Speicherbausteine. Dies deutet auf eine ambivalente Marktsituation bei verschiedenen Speichertypen hin.",
-     "quellen": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Erste-SSDs-werden-guenstiger-11556670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      },
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Speicherkrise-Fairphone-erhoeht-Preise-fuer-Fairphone-6-und-6-um-100-Euro-11556484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ]
-    },
-    {
-     "titel": "Illegaler Datenzugriff bei DHL gemeldet",
-     "text": "Das Logistikunternehmen DHL wurde Opfer eines illegalen Zugriffs auf interne Datensysteme. Unbefugte konnten Informationen einsehen, wobei das Unternehmen den Zugriff nach eigenen Angaben inzwischen gestoppt hat. Die Paketzustellung und andere Dienstleistungen waren von dem Vorfall nicht betroffen und liefen normal weiter. Es ist bereits der zweite gemeldete Vorfall dieser Art in kurzer Zeit, nachdem auch beim Portal NIUS Kundendaten abgeflossen sind.",
-     "quellen": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/DHL-meldet-illegalen-Zugriff-auf-interne-Systeme-11556848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      },
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ]
-    },
-    {
-     "titel": "Regierung plant Erleichterungen für Robotaxi-Betrieb",
-     "text": "Die Bundesregierung bereitet neue Regelungen vor, um den Regelbetrieb von überwachten Robotaxis in Deutschland zu erleichtern. Anbieter wie Waymo stehen bereit, ihre Dienste auf den öffentlichen Straßenverkehr auszuweiten. Ziel ist es, den Einstieg in das autonome Fahren durch klare rechtliche Rahmenbedingungen zu fördern. Die Fahrzeuge sollen dabei weiterhin unter menschlicher Fernüberwachung stehen, um die Sicherheit im Stadtverkehr zu gewährleisten.",
+     "titel": "US-Gesetzentwurf fordert Meldepflicht für chinesische KI-Modelle",
+     "text": "Zwei US-Abgeordnete haben den „Trace Act“ eingebracht, der eine Registrierungspflicht für offene KI-Modelle aus China vorsieht. Davon betroffen wären unter anderem Modelle wie Qwen von Alibaba. Hintergrund ist die Sorge um die nationale Sicherheit und den Datenschutz bei der Nutzung ausländischer KI-Technologie. Sollte das Gesetz verabschiedet werden, müssten US-Entwickler die Nutzung dieser Modelle offiziell melden, was den freien Austausch von Open-Source-KI einschränken könnte.",
      "quellen": [
       {
        "name": "Golem",
-       "url": "https://www.golem.de/news/neue-regelung-geplant-ueberwachte-robotaxis-als-einstieg-ins-autonome-fahren-2612-216248.html"
+       "url": "https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html"
       }
      ]
     },
     {
-     "titel": "Fraunhofer-Studie: Klimaneutralität ohne neue Technik möglich",
-     "text": "Laut einer Untersuchung des Fraunhofer ISI kann die EU ihre Klimaziele allein mit bereits erprobten Technologien erreichen. Der Einsatz von „Wundertechniken“, neuen Kernreaktoren oder speziellen KI-Lösungen sei für die Klimaneutralität nicht zwingend erforderlich. Die Studie betont, dass die konsequente Anwendung bestehender Lösungen für die Energiewende ausreicht. Dies widerspricht Forderungen nach massiven Investitionen in noch nicht marktreife Technologien.",
+     "titel": "HashiCorp meldet Datenabfluss nach Einbruch",
+     "text": "Beim Softwarehersteller HashiCorp sind sensible Daten abgeflossen, woraufhin der Dienst HCP Terraform vorübergehend abgeschaltet wurde. Laut Unternehmen gibt es bisher keine Hinweise darauf, dass Softwarepakete selbst kompromittiert wurden. Warum der Einbruch möglich war, wird noch untersucht; Nutzer von Terraform und Vault sind aufgerufen, ihre Sicherheitskonfigurationen zu prüfen. Die Folge ist eine erhöhte Wachsamkeit bei Unternehmen, die auf diese Infrastruktur-Tools setzen.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/HashiCorp-Angreifer-kapern-Bot-Accounts-und-greifen-GitHub-Repositories-an-11558108.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "titel": "Harley-Davidson-Ableger LiveWire meldet Insolvenz an",
+     "text": "Der Elektro-Motorradhersteller LiveWire, eine Ausgründung von Harley-Davidson, hat Insolvenz nach Chapter 11 angemeldet. Das Unternehmen begründet diesen Schritt mit anhaltenden operativen Verlusten und negativen Cashflows. Trotz der Restrukturierungsbemühungen konnte der Fortbestand nicht gesichert werden. Die Folge ist eine ungewisse Zukunft für die Marke und ein Rückschlag für die E-Mobilität im Motorradsegment.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
+      }
+     ]
+    },
+    {
+     "titel": "OpenAI gründet Tochterfirma in China für Hardware-Lieferkette",
+     "text": "OpenAI hat in Shanghai eine Handelsfirma gegründet, um die Lieferkette für künftige Hardware-Projekte zu sichern. Das erste eigene KI-Gerät des Unternehmens wird frühestens für Ende Februar 2027 erwartet. Warum dieser Schritt erfolgt, liegt in der Notwendigkeit, direkten Zugriff auf Fertigungskapazitäten in Asien zu erhalten. Dies markiert den Übergang von OpenAI von einem reinen Software- zu einem potenziellen Hardware-Anbieter.",
+     "quellen": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "titel": "Nintendo Switch 2 setzt auf microSD Express Karten",
+     "text": "Die kommende Nintendo Switch 2 wird für die Speicherung von Spielen microSD Express Karten nutzen, die optisch herkömmlichen Karten ähneln, aber deutlich schneller sind. Diese Karten ermöglichen eine bis zu 4,4-fache Steigerung der Datentransferrate im Vergleich zum Vorgängermodell. Warum dieser Wechsel erfolgt, liegt an den gestiegenen Anforderungen moderner Spiele an die Ladegeschwindigkeit. Nutzer müssen beim Kauf auf das „EX“-Symbol achten, um die volle Leistung der Konsole auszuschöpfen.",
+     "quellen": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
+      }
+     ]
+    },
+    {
+     "titel": "Android 17 kann vollständig im Browser ausgeführt werden",
+     "text": "Mit dem Projekt „Wasmdroid“ ist es gelungen, das Betriebssystem Android 17 lokal innerhalb eines Webbrowsers auszuführen. Die Ausführung erfordert keine Cloud-Anbindung, benötigt jedoch mehrere Gigabyte Arbeitsspeicher und einen umfangreichen Download. Warum dies entwickelt wurde, liegt im Bestreben, die Plattformunabhängigkeit von Android zu erhöhen. Die Folge ist die Möglichkeit, Android-Apps ohne Emulator direkt in Browser-Umgebungen zu testen und zu nutzen.",
      "quellen": [
       {
        "name": "Golem",
-       "url": "https://www.golem.de/news/fraunhofer-studie-eu-braucht-fuer-klimaneutralitaet-keine-wundertechnik-2612-216245.html"
+       "url": "https://www.golem.de/news/wasmdroid-android-17-laeuft-vollstaendig-im-browser-2612-216299.html"
       }
      ]
     }
